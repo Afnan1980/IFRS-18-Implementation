@@ -3,22 +3,37 @@
 | | |
 |---|---|
 | **For** | SDL finance and financial reporting team |
-| **Version** | 1.3, 14 December 2026 |
-| **Based on** | *IFRS 18 Implementation and Transition Paper — SDL*, v1.1 ("the Paper") |
-| **Company data** | SDL financial profile for the year ended 30 June 2026 **[SDL-FI]**, plus illustrative assumptions marked **(IA)** |
-| **Conventions** | **[M]** mandatory requirement · **[R]** recommended practice · **[P]** proposal, not yet in force · ⚠ item for review. Amounts in Rs million |
+| **Version** | 2.0, 14 December 2026. Revised after independent review (Section 10.4) |
+| **Technical source** | `SDL_IFRS18_Transition_Paper.md` **v1.1**, repository commit `986e612` ("the Paper"). The review compared Draft v0.5, which v1.1 supersedes |
+| **Company data** | SDL financial profile, year ended 30 June 2026 **[SDL-FI]**, plus illustrative assumptions **IA1–IA6** (Section 0.2) |
+| **Conventions** | **[M]** mandatory · **[R]** recommended · **[P]** proposal, not in force · **IA** illustrative assumption · Rs million |
 
 ---
 
-## How to use this manual
+## 0. How to use this manual
 
-Work through Sections 1 to 8 in order. Each section gives the requirement, numbered steps, a template and a worked example.
+Work through Sections 1–8 in order. Sections 2–6 contain steps, templates and worked examples; Sections 1, 7 and 8 contain steps and checklists. SDL figures are illustrative, and the method applies to any financial statements.
 
-**Illustrative figures.** All SDL figures in this manual are illustrative. They are there to explain IFRS 18 presentation and disclosure, and the steps, templates and checklists can be applied to any set of financial statements. For SDL, the comparative year to restate is **FY2027** (1 July 2026 – 30 June 2027).
+### 0.1 Reconciliation rules
 
-Where the Paper and an authoritative source disagree, the authoritative source prevails, and the difference is flagged with ⚠ in Section 10.
+IFRS 18 changes presentation, not recognition or measurement. On restatement:
 
-**Golden rule.** IFRS 18 changes presentation only. Profit before taxation (1,510), profit for the year (1,060) and net cash movement must not change on restatement.
+1. **Profit for the year, total comprehensive income and net cash movement must not change.** Any difference is an error.
+2. **Intermediate subtotals may change** when an item changes category; e.g. a minimum-tax levy moved out of taxation changes profit before taxation, not profit for the year.
+3. **Reconcile and explain every subtotal change**; investigate before concluding it is an error.
+
+### 0.2 Illustrative assumptions (IA)
+
+Replace these with actual analysis when applying the manual.
+
+| Ref | Assumption | Affects |
+|---|---|---|
+| IA1 | The 450 taxation charge (which includes minimum tax) is treated entirely as IAS 12 income tax. Any levy portion would move outside the income taxes category | Profit before taxation, operating profit, EBITDA, MPM tax rate |
+| IA2 | WWF 30.2 (2% of profit before tax); WPPF 39.8 (the residual of the combined 70) | Employee benefits, nature note |
+| IA3 | The taxable gain on vehicle disposal equals the accounting gain (30) | Adjusted profit after tax |
+| IA4 | No IAS 36 impairments | 18.118(b) EBITDA of 1,965 |
+| IA5 | No specified main business activity | All classifications |
+| IA6 | WWF is not an IAS 12 income tax | Operating profit |
 
 ---
 
@@ -26,137 +41,135 @@ Where the Paper and an authoritative source disagree, the authoritative source p
 
 ### 1.1 Key dates [M]
 
-SDL's financial year ends on 30 June [SDL-FI §1]. IFRS 18 applies to annual periods beginning on or after 1 January 2027 ([IFRS 18.C1][i18]), and SECP has notified it in Pakistan for the same periods ([S.R.O. 2444(I)/2025][sro]). This gives:
+IFRS 18 applies to annual periods beginning on or after 1 January 2027 ([IFRS 18.C1][i18]), and was notified in Pakistan by [S.R.O. 2444(I)/2025][sro]. SDL's financial year ends on 30 June [SDL-FI §1].
 
 | Milestone | Date | Basis |
 |---|---|---|
-| FY2027 half-year close (comparative year, still IAS 1) | 31 Dec 2026 | Comparative data must be preserved |
-| FY2027 annual statements (IAS 1) with IAS 8.30–31 disclosure | Year ending 30 Jun 2027 | [IAS 8.30–31][i8] |
-| First IFRS 18 interim report | Quarter ending 30 Sep 2027 | [IFRS 18.C4–C5][i18]; [IAS 34.61][i34] |
-| First IFRS 18 half-year report | 31 Dec 2027 | As above |
-| Third-quarter IFRS 18 interim | 31 Mar 2028 | As above |
-| First IFRS 18 annual statements, FY2027 restated | Year ending 30 Jun 2028 | [IFRS 18.C2–C3][i18] |
+| FY2027 half-year close (comparative year, still IAS 1) | 31 Dec 2026 | Preserve data for restatement |
+| FY2027 annual statements with pre-adoption disclosure | Year ending 30 Jun 2027 | [IAS 8.30–31][i8] |
+| First IFRS 18 interim | Quarter ending 30 Sep 2027 | [IFRS 18.C4–C5][i18]; [IAS 34.61][i34] |
+| Half-year interim | 31 Dec 2027 | As above |
+| Third-quarter interim | 31 Mar 2028 | As above |
+| First IFRS 18 annual statements (FY2027 restated) | Year ending 30 Jun 2028 | [IFRS 18.C2–C3][i18] |
 
-Quarterly statements are transmitted under section 237 ([SECP guidance][secpq]) and annual statements prepared under section 225 ([Companies Act, 2017][ca]); deadlines are unchanged.
+### 1.2 Statutory reporting process [M]
 
-### 1.2 Roles
-
-| Role | Abbreviation | Main responsibilities |
+| Requirement | Detail | Reference |
 |---|---|---|
-| Chief Financial Officer | CFO | Owner; approves policies and MPMs |
-| Financial Reporting Manager | FRM | Project lead; restatement, notes, interims |
-| Management Accountant | MA | Expenses by nature; cost centres |
-| Tax Manager | TM | Income tax category; MPM tax effects |
-| ERP / IT lead | IT | Account tagging; reports |
-| Treasury | TR | Interest and dividend cash flows; covenants |
-| Investor Relations | IR | Published measures |
-| Audit Committee | AC | Approves policies, MPM changes |
-| External auditor | EA | Agrees approach before first interim |
+| Quarterly transmission | Within 30 days of the end of Q1 and Q3; within 60 days of the end of Q2 | s.237, [SECP guidance][secpq] |
+| Half-year review | Cumulative half-year figures are subject to a limited-scope review by the statutory auditors | s.237, [SECP guidance][secpq] |
+| Approval and signing | Board approval; signed for the Board by the chief executive, at least one director and the CFO (two directors if the chief executive is not in Pakistan) | ss.232, 237, [SECP guidance][secpq] |
+| Filing | Electronic transmission to SECP, posting on the company website, and filing with the Registrar | [SECP guidance][secpq] |
+| Annual statements | Prepared under s.225; approved and authenticated under s.232 | [Companies Act, 2017][ca] |
 
-### 1.3 Phase plan (consistent with Paper Section 7)
+### 1.3 Roles
 
-| Phase | Timing | Tasks | Lead | Output |
-|---|---|---|---|---|
-| 0. Data preservation | Now – 31 Dec 2026 | Keep account-level detail for Q1–Q2 FY2027 | FRM | Archived trial balances |
-| 1. Governance | Jan 2027 | Confirm classifications and main business activity; document the expense-presentation assessment | CFO | Signed policy memo |
-| 2. Data and systems | Jan – Mar 2027 | Tag the chart of accounts; tag Q3 FY2027 from day one; re-tag Q1–Q2; capture expenses by nature by functional line; map interest and dividend cash flows | FRM / MA / IT | Tagged ledger, mapping file |
-| 3. MPMs and stakeholders | Jan – Apr 2027 | Inventory of published measures; EBITDA definition; investor and AC briefings | CFO / IR | MPM register |
-| 4. Dry runs | Apr – Jun 2027 | Restate Q1–Q3 FY2027 end to end; draft notes; agree the approach with the EA | FRM | Dry-run pack |
-| 5. FY2027 close | Jul – Sep 2027 | IAS 1 statements with the IAS 8.30–31 disclosure; final FY2027 restatement and C3 reconciliation | FRM | Restated FY2027 |
-| 6. Go-live | Quarter to 30 Sep 2027 | First IFRS 18 interim | CFO | Q1 FY2028 interim |
+| Role | Responsibilities |
+|---|---|
+| CFO | Owner; approves policies and MPMs; signs |
+| Financial Reporting Manager (FRM) | Lead; restatement, notes, interims |
+| Management Accountant (MA) | Expenses by nature; cost centres |
+| Tax Manager (TM) | Taxes, levies, WPPF/WWF, MPM tax |
+| IT/ERP lead | Account tagging and reports |
+| Treasury (TR) | Interest and dividend cash flows; covenants |
+| Investor Relations (IR) | Written public communications |
+| Company Secretary (CS) | Board papers; filing evidence |
+| Audit Committee (AC) | Reviews and recommends; approves MPM changes |
+| Board | Approves the statements |
+| External auditor (EA) | Approach; half-year review; audit |
 
-**[R]** Hold a project check-in every two weeks, and log every classification judgement.
+### 1.4 Phase plan
+
+| Phase | Timing | Tasks | Lead |
+|---|---|---|---|
+| 0 Data preservation | Now – 31 Dec 2026 | Keep account-level detail for Q1–Q2 FY2027 | FRM |
+| 1 Governance | Jan 2027 | Assess the main business activity and expense presentation; replace IA1–IA6 with actual analysis | CFO / TM |
+| 2 Data and systems | Jan – Mar 2027 | Tag the chart of accounts; tag Q3 FY2027 onwards and re-tag Q1–Q2; capture nature-by-function data; map cash flows | FRM / MA / IT |
+| 3 MPMs and stakeholders | Jan – Apr 2027 | Set up the MPM register; settle the EBITDA definition; review the loan agreement; brief the AC | CFO / IR / TR |
+| 4 Dry runs | Apr – Jun 2027 | Restate Q1–Q3 FY2027 end to end; draft notes; agree with the EA | FRM |
+| 5 FY2027 close | Jul – Sep 2027 | IAS 1 statements with the IAS 8.30–31 disclosure; final restatement and C3 reconciliation | FRM |
+| 6 Go-live | Q1 FY2028 | First IFRS 18 interim, transmitted within 30 days | CFO / CS |
 
 ---
 
 ## 2. Line-by-line mapping from IAS 1 to IFRS 18 categories
 
-### 2.1 The rules you are applying [M]
+### 2.1 Rules [M]
 
-- **Five categories.** Every income and expense item goes into one of: operating, investing, financing, income taxes, discontinued operations ([IFRS 18.47][i18]).
-- **Main business activity first.** Assess whether SDL has a specified main business activity, such as investing in particular types of assets or providing financing to customers ([IFRS 18.49][i18]). For the illustration, SDL has none.
-- **Operating** is the residual category ([IFRS 18.52][i18]).
-- **Investing** covers income and expenses from:
-  - associates, joint ventures and unconsolidated subsidiaries;
-  - cash and cash equivalents;
-  - other assets that generate a return largely independently of SDL's other resources ([IFRS 18.53][i18]).
-  
-  Income from cash and cash equivalents is investing without any further assessment ([IFRS 18.B39][i18]).
-- **Financing** covers income and expenses from liabilities that only raise finance. For other liabilities, it includes only interest and the effects of interest-rate changes ([IFRS 18.59–61][i18]). Interest on lease liabilities is financing ([IFRS 18.B54][i18]).
-- **Income taxes** holds only tax expense under IAS 12 ([IFRS 18.67][i18]).
-- **Foreign exchange differences** follow the item that gave rise to them ([IFRS 18.B65–B66][i18]). Use operating if tracing the item would involve undue cost or effort ([IFRS 18.B68][i18]).
-- **Required subtotals:** operating profit or loss; profit or loss before financing and income taxes; profit or loss ([IFRS 18.69][i18]).
+- **Five categories:** operating, investing, financing, income taxes and discontinued operations ([IFRS 18.47][i18]). Assess first whether the entity has a specified main business activity ([18.49][i18]).
+- **Operating:** the residual category ([18.52][i18]).
+- **Investing:** income and expenses from associates, joint ventures and unconsolidated subsidiaries; from cash and cash equivalents; and from other assets that generate a largely independent return ([18.53][i18]). Income from cash and cash equivalents is investing without further assessment, **subject to 18.56(a)–(b)** ([18.B39][i18]).
+- **Financing:** income and expenses on liabilities that only raise finance. For other liabilities, only interest and the effects of interest-rate changes ([18.59–61][i18]). Lease interest is financing ([18.B54][i18]).
+- **Income taxes:** IAS 12 tax expense or tax income, and the related foreign exchange differences ([18.67][i18]).
+- **Foreign exchange differences:** classified in the category of the underlying item; operating if tracing the item would involve undue cost or effort ([18.B65–B68][i18]).
+- **Subtotals:** operating profit; profit before financing and income taxes (not presented by an entity that applies [18.73][i18]); profit or loss ([18.69][i18]).
 
-### 2.2 SDL mapping table — statement of profit or loss
+### 2.2 SDL mapping — statement of profit or loss
 
-Every line and sub-line in [SDL-FI] is mapped below.
+| # | SDL line [SDL-FI] | Rs m | IAS 1 line now | IFRS 18 category | Detailed caption | Reference |
+|---|---|---:|---|---|---|---|
+| 1 | Revenue | 18,000 | Revenue | Operating | Revenue | [18.52][i18] |
+| 2 | Cost of sales (incl. write-downs of 45) | (14,400) | Cost of sales | Operating | Cost of sales | [18.52, 82][i18] |
+| 3 | Distribution costs | (1,350) | Same | Operating | Distribution costs | [18.52][i18] |
+| 4 | Administrative expenses | (620) | Same | Operating | Administrative expenses | [18.52][i18] |
+| 5 | Profit on deposits and T-bills | 140 | Other income | **Investing** | Profit on deposits and T-bills | [18.53(b)–(c), B39][i18] |
+| 6 | Dividends from listed shares | 40 | Other income | **Investing** | Dividend income | [18.53(c)][i18] |
+| 7 | Gain on disposal of vehicles | 30 | Other income | Operating | Gain on disposal of vehicles | [18.52][i18] |
+| 8 | Scrap sales | 100 | Other income | Operating | Scrap sales | [18.52][i18] |
+| 9 | WPPF (IA2) | (39.8) | Other expenses | Operating | WPPF | [18.52][i18]; [IAS 19.9(c)][i19] |
+| 10 | WWF (IA2, IA6) | (30.2) | Other expenses | Operating | WWF | [18.52, 67][i18] |
+| 11 | Exchange loss on supplier payable | (25) | Other expenses | Operating | Exchange loss | [18.B65–B66][i18] |
+| 12 | Interest on running finance and term loan | (350) | Finance costs | Financing | Interest on borrowings | [18.59–60][i18] |
+| 13 | Interest on lease liabilities | (60) | Finance costs | Financing | Lease interest | [18.61, B54][i18] |
+| 14 | Share of profit of associate | 75 | Below finance costs | **Investing** | Share of profit of associate | [18.53(a), 75(a)(iii)][i18] |
+| 15 | Taxation, incl. minimum tax (IA1) | (450) | Taxation | Income taxes (IAS 12 portion only) | Taxation | [18.67][i18]; [ICAP guidance, §C1 p.5][icapg] |
 
-| # | SDL line or sub-line [SDL-FI] | Rs m | IAS 1 line now | IFRS 18 category | IFRS 18 caption (proposed) | Why | Reference |
-|---|---|---:|---|---|---|---|---|
-| 1 | Revenue | 18,000 | Revenue | Operating | Revenue | Main activity | [18.52][i18] |
-| 2 | Cost of sales (incl. inventory write-downs 45) | (14,400) | Cost of sales | Operating | Cost of sales | Function line; required when presenting by function | [18.52, 82][i18] |
-| 3 | Distribution costs | (1,350) | Distribution costs | Operating | Distribution costs | Function line | [18.52][i18] |
-| 4 | Administrative expenses | (620) | Administrative expenses | Operating | Administrative expenses | Function line | [18.52][i18] |
-| 5 | Profit on bank deposits and T-bills | 140 | Other income | **Investing** | Profit on deposits and T-bills | Cash and cash equivalents or independent-return assets | [18.53(b)–(c), B39][i18] |
-| 6 | Dividends from listed shares | 40 | Other income | **Investing** | Dividend income | Independent-return asset | [18.53(c)][i18] |
-| 7 | Gain on disposal of delivery vehicles | 30 | Other income | Operating | Gain on disposal of vehicles | Operating assets | [18.52][i18] |
-| 8 | Scrap sales | 100 | Other income | Operating | Scrap sales | Arises from operations | [18.52][i18] |
-| 9 | WPPF | (39.8) | Other expenses | Operating | WPPF (employee benefit) | Profit-sharing | [18.52][i18]; [IAS 19.9(c)][i19] |
-| 10 | WWF | (30.2) | Other expenses | Operating | WWF | Not treated as IAS 12 tax | [18.52, 67][i18] |
-| 11 | Exchange loss on supplier payable | (25) | Other expenses | Operating | Exchange loss | Follows the operating payable | [18.B65–B66][i18] |
-| 12 | Interest on running finance and term loan | (350) | Finance costs | Financing | Interest on borrowings | Finance-only liabilities | [18.59–60][i18] |
-| 13 | Interest on lease liabilities | (60) | Finance costs | Financing | Interest on lease liabilities | Specified financing expense | [18.61, B54][i18] |
-| 14 | Share of profit of associate | 75 | Below finance costs | **Investing** | Share of profit of associate | Equity-accounted | [18.53(a)][i18] |
-| 15 | Taxation (includes minimum tax (IA)) | (450) | Taxation | Income taxes | Taxation | Only IAS 12 tax goes in this category; any levy portion is classified outside it | [18.67][i18]; [ICAP guidance][icapg] |
+**Checks:** lines 5–8 total 310; lines 9–10 total 70; lines 9–11 total 95; lines 12–13 total 410.
 
-**Check:** items 9 and 10 total 70 [SDL-FI Note 2], and items 9–11 total 95. Items 5–8 total 310 [SDL-FI Note 1]. Items 12–13 total 410 [SDL-FI Note 3].
+**From mapping to the face of the statement.** Aggregate detailed captions where the items share characteristics and separate presentation is not material ([18.19, 41–43][i18]). Section 3.3 does this as follows:
 
-### 2.3 Statement of financial position headings
+- lines 7 and 8 are combined;
+- lines 9 to 11 are combined;
+- lines 5 and 6 form one investing line.
 
-Check every balance sheet line against the minimum line items in [IFRS 18.103][i18]. The illustrative balance sheet in Paper Appendix D is for illustration only. In particular, goodwill (if any) and the equity-accounted associate must each be a separate line.
+Document the materiality judgement, and disclose the components in the notes.
 
-### 2.4 Steps — building the mapping in the ledger
+### 2.3 Statement of financial position — mapping template
+
+SDL's balance sheet was not supplied, so apply this template to the actual trial balance:
+
+| SDL account group | IFRS 18 line item (18.103–104) | Current / non-current (18.96–102) | Material? (18.19) | Note reference |
+|---|---|---|---|---|
+| *e.g. investment in associate* | Equity-accounted investments | Non-current | | |
+
+- **Required line items:** those in [18.103–104][i18], unless the information is immaterial ([18.19][i18]).
+- **Additional line items:** add them where needed ([18.105, B109–B111][i18]).
+- **Deferred tax:** never classified as current ([18.98][i18]).
+
+Paper Appendix D contains an illustrative balance sheet.
+
+### 2.4 Ledger tagging steps
 
 1. **Export** every income statement account (IT).
-2. **Add the attributes.** Create two attributes on each account: `IFRS18_Category` (OPR / INV / FIN / TAX / DISC) and `IFRS18_Caption`.
-3. **Tag each account.** MA tags each account using the table in 2.2. Split mixed accounts so that each account has only one category. For example, separate profit on deposits from scrap sales if both sit in one "other income" account.
-4. **Review** 100% of the tags (FRM); CFO signs off.
-5. **Lock** the attribute so untagged accounts cannot be posted (IT).
+2. **Add** the attributes `IFRS18_Category` and `IFRS18_Caption`.
+3. **Tag** each account using Section 2.2, and split any mixed accounts (MA).
+4. **Review** all the tags (FRM); the CFO signs off.
+5. **Lock** the attributes, so that untagged accounts cannot be posted.
 6. **Test** the IFRS 18 report on FY2026 against Section 3.3.
 
-### 2.5 Special situations (not present in SDL's illustration)
+### 2.5 Special situations and specialised entities
 
-Use this when an entity's facts differ from SDL's.
-
-| Situation | Requirement [M] | Reference | What to do |
-|---|---|---|---|
-| **Derivatives and hedges** | Designated hedging instrument → category of the hedged item; operating if that would require grossing up. Undesignated risk-management derivative → same rule, or operating if grossing up or undue cost would result. Other derivatives → financing if they relate to a finance-only transaction, otherwise operating. Grossing up is prohibited | [18.B70–B76][i18] | Tag derivative gain/loss accounts by the risk each instrument manages |
-| Hyperinflation | Net monetary position gain or loss may sit with related items (such as interest and FX differences), otherwise operating | [18.B69][i18] | Apply only if IAS 29 applies |
-| **Discontinued operations** | Separate category, classified as IFRS 5 requires; single total in profit or loss | [18.47(e), 68, 75(a)(v)][i18] | Exclude from the operating, investing and financing tags |
-| **Equity-method investees** | Separate line for the share of profit. A subtotal of operating profit plus all equity-method income is permitted and is not an MPM | [18.75(a)(iii), 118(c)][i18] | Decide whether to show the 118(c) subtotal; if so, use it consistently |
-| **Groups** | Present the split of profit or loss between owners of the parent and non-controlling interests, outside the five categories | [18.76][i18] | Tag consolidation adjustments by category; give MPM NCI effects ([18.123][i18]) |
-| **"Other" labels and offsetting** | Use "other" only if no more informative label exists. Offsetting is not allowed unless a standard requires or permits it | [18.B25–B28][i18] | Review every "other" line and every netted line |
-| **Where information goes** | The primary statements give structured summaries; the notes give material supporting information. Aggregate or disaggregate based on shared characteristics | [18.16–17, B16–B24][i18] | Decide whether each item goes on the face of the statements or in the notes |
-| **Balance sheet classification** | Current/non-current split, unless liquidity order is more useful. Current-asset and current-liability criteria apply; deferred tax is never current | [18.96–102][i18] | Check the classification for every balance sheet account |
-
-### 2.6 Specialised entities
-
-**Step 1 — assess the main business activity** ([18.49][i18]; [B30–B41][i18]):
-
-1. Ask whether the entity invests in assets, or provides financing to customers, as a main business activity. An entity may have both.
-2. Use evidence, not assertion. A strong indicator is a gross-profit-like subtotal, such as net interest income or net rental income, that is used externally or internally as an important performance indicator. A reportable segment with a single such activity is also evidence (B33–B36).
-3. Assess the reporting entity as a whole. A subsidiary and its group can reach different answers (B37).
-4. Assess investments that are not equity-accounted individually or by group, and other independent-return assets by IFRS 7 class (B38, B40).
-5. Apply any change in the outcome prospectively, and disclose amounts before and after the change (B41; [18.51][i18]).
-
-**Step 2 — apply the special rules:**
-
-| Entity type (examples per B31–B32) | Key classification | Reference |
+| Situation | Requirement [M] | Reference |
 |---|---|---|
-| Investment entity, investment property company | Income from investments held as a main activity → operating; equity-accounted investees stay investing | [18.55–58][i18] |
-| Insurer | Insurance finance income and expenses (IFRS 17), and income and expenses on participating investment contracts → operating | [18.64][i18] |
-| Bank, lender, finance lessor, entity financing customers' purchases | Customer-financing amounts → operating; policy choice for other financing and for cash; then the 18.73 effect on subtotals | [18.56, 65–66, 73][i18] |
-| Any of the above | Cash flows follow the IFRS 18 classification | [IAS 7.34B–34D][i7] |
+| Derivatives and hedges | Hedging instrument follows hedged item (operating if grossing up); other derivatives financing if finance-only, else operating | [18.B70–B76][i18] |
+| Hyperinflation | Net monetary position with related items, else operating | [18.B69][i18] |
+| Discontinued operations | As IFRS 5 requires; single total | [18.47(e), 68, 75(a)(v)][i18] |
+| Equity-method investees | Separate line; optional 118(c) subtotal (not an MPM) | [18.75(a)(iii), 118(c)][i18] |
+| Groups | Profit allocated to owners and NCI, outside the categories | [18.76][i18] |
+| Main-business-activity assessment | Evidence-based (e.g. gross-profit-like KPI, single-activity segment); entity as a whole; changes prospective | [18.49–51, B30–B41][i18] |
+| Investment entities, property companies | Main-activity investment income → operating | [18.55–58][i18] |
+| Insurers | Insurance finance income/expense → operating | [18.64][i18] |
+| Banks, lenders, finance lessors | Customer financing → operating; policy choices; 18.73 | [18.56, 65–66, 73][i18]; [IAS 7.34B–34D][i7] |
 
 ---
 
@@ -164,23 +177,21 @@ Use this when an entity's facts differ from SDL's.
 
 ### 3.1 Requirements [M]
 
-- **Retrospective application.** Apply IFRS 18 retrospectively under IAS 8. The quantitative information in IAS 8.28(f) is not required ([IFRS 18.C2][i18]).
-- **Annual reconciliation.** For the comparative period immediately before first application, disclose a reconciliation for each profit or loss line item, showing the restated amount against the amount previously presented under IAS 1 ([IFRS 18.C3][i18]).
-- **SDL application.** The first annual statements are for FY2028, so the comparative year to restate and reconcile is FY2027.
+Apply IFRS 18 retrospectively under IAS 8; the IAS 8.28(f) quantitative information is not required ([IFRS 18.C2][i18]). For the immediately preceding period, reconcile each profit or loss line item as restated to the amount previously presented ([18.C3][i18]). For SDL, that period is FY2027.
 
 ### 3.2 Steps
 
-1. **Freeze** the FY2027 IAS 1 statements as issued (the "previously presented" amounts).
-2. **Run** the FY2027 trial balance by `IFRS18_Category`.
-3. **Rebuild** the statement of profit or loss with IFRS 18 captions and subtotals.
-4. **Reconcile each line.** Prepare the C3 reconciliation (template 3.4).
-5. **Apply the golden rule**; any difference is a tagging error.
-6. **Repeat** for each FY2027 quarter and cumulative period (Section 7).
-7. **Review** (FRM → CFO → EA) and archive the workings.
+1. **Freeze** the FY2027 IAS 1 statements as issued.
+2. **Run** the FY2027 trial balance by category.
+3. **Rebuild** the statement of profit or loss, using the aggregation in Section 2.2.
+4. **Reconcile** every line using template 3.4.
+5. **Apply** the reconciliation rules in Section 0.1.
+6. **Repeat** for each FY2027 quarter and each cumulative period (Section 7).
+7. **Review** (FRM, then CFO, then EA) and archive the workings.
 
-### 3.3 Worked example — FY2026 dry run
+### 3.3 Worked example — FY2026 (illustrative; IA1–IA6)
 
-| Line item | IAS 1 as reported [SDL-FI §2] | Reclassification | IFRS 18 | Category |
+| Line item | IAS 1 [SDL-FI §2] | Reclassification | IFRS 18 | Category |
 |---|---:|---:|---:|---|
 | Revenue | 18,000 | – | 18,000 | Operating |
 | Cost of sales | (14,400) | – | (14,400) | Operating |
@@ -189,100 +200,126 @@ Use this when an entity's facts differ from SDL's.
 | Administrative expenses | (620) | – | (620) | Operating |
 | Other income | 310 | (310) | – | |
 | Scrap sales and gain on disposal of vehicles | – | 130 | 130 | Operating |
-| WPPF (39.8), WWF (30.2) and exchange loss (25) (IA split) | (95) | – | (95) | Operating |
+| WPPF, WWF and exchange loss | (95) | – | (95) | Operating |
 | **Operating profit** | **1,845** | **(180)** | **1,665** | Subtotal |
 | Share of profit of associate | 75 | – | 75 | Investing |
 | Profit on deposits and T-bills, and dividends | – | 180 | 180 | Investing |
 | **Profit before financing and income taxes** | – | – | **1,920** | Subtotal |
-| Finance costs (borrowings 350; leases 60) | (410) | – | (410) | Financing |
+| Finance costs | (410) | – | (410) | Financing |
 | **Profit before taxation** | **1,510** | – | **1,510** | |
-| Taxation | (450) | – | (450) | Income taxes |
+| Taxation (IA1) | (450) | – | (450) | Income taxes |
 | **Profit for the year** | **1,060** | – | **1,060** | Subtotal |
 
-**Proof:** 3,600 − 1,350 − 620 + 130 − 95 = 1,665. Then 1,665 + 75 + 180 = 1,920, and 1,920 − 410 = 1,510. Finally, 1,510 − 450 = 1,060. The reclassification column nets to nil: −310 + 130 + 180 = 0.
+**Proof:**
+- 3,600 − 1,350 − 620 + 130 − 95 = 1,665
+- 1,665 + 75 + 180 = 1,920
+- 1,920 − 410 = 1,510
+- 1,510 − 450 = 1,060
 
-### 3.4 Template — C3 reconciliation note (FY2027)
+The reclassification column nets to nil.
 
-| Line item | As previously presented (IAS 1) | Reclassification | As restated (IFRS 18) | Explanation |
+### 3.4 Template — C3 reconciliation (FY2027)
+
+| IFRS 18 line | As previously presented (IAS 1) | Reclassification | As restated | Explanation |
 |---|---:|---:|---:|---|
-| *(each line as issued)* | | | | *Category moved from/to, with IFRS 18 paragraph* |
-| **Profit before taxation** | *must equal* | **nil** | *must equal* | |
-| **Profit for the year** | *must equal* | **nil** | *must equal* | |
-
-**[R]** Take explanations from Section 2.2, which gives each reclassification its paragraph reference.
+| Revenue | | – | | No change |
+| Cost of sales | | – | | No change |
+| Distribution costs | | – | | No change |
+| Administrative expenses | | – | | No change |
+| Other income | | (total) | – | Split into the lines below |
+| Scrap sales and gain on disposal of vehicles | – | | | From other income; operating (18.52) |
+| WPPF, WWF and exchange loss | | – | | Caption change only (18.43) |
+| **Operating profit** | | | | Investing items removed |
+| Share of profit of associate | | – | | Now investing (18.53(a)) |
+| Profit on deposits and T-bills, and dividends | – | | | From other income (18.53) |
+| **Profit before financing and income taxes** | – | | | New subtotal (18.69(b)) |
+| Finance costs | | – | | Financing (18.59–61) |
+| **Profit before taxation** | | | | Changes only if a levy is reclassified (IA1) |
+| Taxation | | | | IAS 12 portion only (18.67) |
+| **Profit for the year** | | **nil** | | Must not change |
 
 ---
 
-## 4. Preparing the new disclosures and notes
+## 4. New disclosures and notes
 
-### 4.1 Expense presentation assessment [M]
+### 4.1 Expense presentation [M]
 
-Present operating expenses as the most useful structured summary, by nature, function or both. Each line must aggregate expenses on only one characteristic ([IFRS 18.78–79][i18]). Function presentation needs a cost of sales line and a description of the expenses in each function line ([IFRS 18.82][i18]).
+Present operating expenses in the way that provides the most useful structured summary: by nature, by function, or both. Each line item uses only one characteristic ([18.78–79][i18]). Presenting by function requires a cost of sales line and a description of the expenses in each functional line ([18.82][i18]).
 
-**Steps**
+**Steps:**
 
-1. FRM documents why function presentation is most useful (for SDL: management reporting follows cost of sales, distribution and administration).
-2. Draft the descriptions for each function line. A starting point from [SDL-FI §2]:
-   - **Cost of sales:** purchases, freight-in, warehouse costs and inventory write-downs.
-   - **Distribution:** delivery fleet, sales staff and vehicle depreciation.
-   - **Administration:** head office staff, rent, IT and software amortisation.
-3. CFO approves; include in the policy note.
+1. FRM documents why function presentation is most useful (SDL's management reporting follows the functions).
+2. Describe each line [SDL-FI §2]: cost of sales (purchases, freight-in, warehousing, write-downs); distribution (fleet, sales staff, vehicle depreciation); administration (head office, rent, IT, software amortisation).
+3. CFO approves.
 
 ### 4.2 Expenses-by-nature note [M]
 
-When expenses are presented by function, disclose in a single note:
+The note discloses totals for each of the following ([18.83][i18]):
 
-- totals for depreciation, amortisation, employee benefits, impairment losses and their reversals, and inventory write-downs and their reversals;
-- for each total, the amount included in each operating line item;
-- any non-operating line items that also include part of it ([IFRS 18.83][i18]).
+- depreciation;
+- amortisation;
+- employee benefits: both IAS 19 benefits **and** IFRS 2 employee services;
+- impairment losses and their reversals;
+- inventory write-downs and their reversals.
 
-**Steps**
+For each total, it shows the amount in each operating line item, and names any non-operating line items that include part of it.
 
-1. MA maps depreciation and payroll (including WPPF) by cost centre to the functional lines.
-2. FRM identifies IAS 36 impairments, and impairment and write-down reversals.
-3. Complete the template without adding these amounts again.
+**Steps:**
 
-**Template with illustrative SDL totals** (allocate each total to the functional lines from the cost-centre data):
+1. MA maps depreciation and payroll to the functional lines by cost centre, including WPPF and any share-based payments.
+2. FRM identifies impairments, reversals and any amounts in non-operating lines.
+3. Complete the template and reconcile it to the source totals.
 
-| Expense | Total | Cost of sales | Distribution | Administrative | Other operating expenses |
-|---|---:|---:|---:|---:|---:|
-| Depreciation | 280 | [allocate] | [allocate] | [allocate] | – |
-| Amortisation (software) | 20 | – | – | [allocate] | – |
-| Employee benefits (1,150 + WPPF 39.8) | 1,189.8 | [allocate] | [allocate] | [allocate] | 39.8 |
-| Impairment losses and reversals (IAS 36) | None reported | | | | |
-| Inventory write-downs and reversals | 45 | 45 | – | – | – |
+| Expense | Total | Cost of sales | Distribution | Admin | Other operating | Non-operating lines |
+|---|---:|---:|---:|---:|---:|---|
+| Depreciation | 280 | [allocate] | [allocate] | [allocate] | – | None |
+| Amortisation | 20 | – | – | [allocate] | – | None |
+| Employee benefits, IAS 19 (1,150 + WPPF 39.8, IA2) | 1,189.8 | [allocate] | [allocate] | [allocate] | 39.8 | None |
+| Employee benefits, IFRS 2 | None reported | | | | | |
+| Impairment losses / reversals (IAS 36) | None (IA4) / none | | | | | |
+| Inventory write-downs / reversals | 45 / none | 45 | – | – | – | None |
 
-### 4.3 Aggregation and labelling [M]
+**Reconciliation to [SDL-FI Note 4]:** identified expenses of 1,495, plus WPPF of 39.8 (in other expenses, IA2), give 1,534.8. Nothing is double-counted: the 1,495 sits within the functional lines and the 39.8 within other operating expenses.
 
-Group items with shared characteristics, separate dissimilar ones, and do not obscure material information ([IFRS 18.41–43][i18]). Labels must clearly identify what each line contains ([IFRS 18.B82][i18]).
+### 4.3 Labelling, aggregation and offsetting [M]
 
-**Step:** Replace SDL's "Other income" and "Other expenses" with the descriptive captions in Section 2.2. FRM keeps a materiality memo for any remaining aggregated line.
+- **Labels:** must faithfully represent the items ([18.43, B24][i18]).
+- **"Other":** use it only if no more informative label exists ([18.B25–B26][i18]).
+- **Offsetting:** not permitted unless a standard requires or permits it ([18.44, B27–B28][i18]).
 
-### 4.4 Other primary statements and notes [M]
+**Step:** replace SDL's "Other income" and "Other expenses" captions with those in Section 2.2.
 
-| Item | What to do | Reference |
+### 4.4 Other statements and notes [M]
+
+| Item | Requirement | Reference |
 |---|---|---|
-| Statement of financial position | Check the minimum line items; present the associate separately | [IFRS 18.103][i18] |
-| Other comprehensive income | Split into items that will be reclassified to profit or loss and items that will not; give the share of associates' OCI its own line | [IFRS 18.88–89][i18] |
-| Changes in equity | Total comprehensive income, restatement effects and a reconciliation for each equity component | [IFRS 18.107][i18] |
-| Notes | Basis of preparation, accounting policies, and information not presented in the primary statements | [IFRS 18.113][i18] |
-| Compliance and going concern statements | Now required by IAS 8, renamed *Basis of Preparation of Financial Statements* | [IASB, IFRS 18 page][stdpage]; [BDO *IFR Bulletin 2024/04*, section 2][bdo] |
-| Additional EPS (if used) | Notes only; numerator must be an IFRS 18 subtotal or an MPM; basic and diluted with equal prominence | [IAS 33.73B–73C][i33] |
-| Segment note | SDL is in scope as a listed company; material items now refer to IFRS 18.42 | [IFRS 8.2, 23(f), 36D][if8] |
+| Statement of financial position | Use the template in Section 2.3 | [18.96–106][i18] |
+| OCI | Two categories: items that will be reclassified and items that will not; separate line for the share of associates' OCI | [18.88–89][i18] |
+| Changes in equity | Total comprehensive income, restatement effects, and a reconciliation of each component | [18.107][i18] |
+| Notes | Basis of preparation, accounting policies, and information not presented in the primary statements | [18.113][i18] |
+| Compliance statement | Explicit and unreserved | [IAS 8.6B][i8] |
+| Going concern | Assessment covering at least 12 months; disclose any material uncertainties | [IAS 8.6K–6L][i8] |
+| Additional EPS | In the notes only. The numerator must be an IFRS 18 total or subtotal (paras 69, 86, 118) or an MPM, attributable to ordinary equity holders of the parent. Use IAS 33 weighted-average shares; give basic and diluted with equal prominence; the MPM disclosures apply | [IAS 33.73B–73C][i33] |
+| Segments | SDL is in scope as a listed company; material items now refer to IFRS 18.42 | [IFRS 8.2, 23(f), 36D][if8] |
 
-### 4.5 Pre-adoption disclosure in the FY2027 statements [M]
+### 4.5 Pre-adoption disclosure (FY2027) [M]
 
-Disclose that IFRS 18 has not been applied, together with any known or reasonably estimable information about its possible impact ([IAS 8.30][i8]). Consider including:
+Disclose that IFRS 18 has not been applied, together with any known or reasonably estimable impact ([IAS 8.30][i8]). Consider including ([IAS 8.31][i8]):
 
-- the standard's title;
+- the title;
 - the nature of the change;
-- the mandatory date;
-- SDL's planned date of first application;
-- either the expected impact or a statement that it cannot be reasonably estimated ([IAS 8.31][i8]).
+- the mandatory date and the planned date of adoption;
+- the expected impact, or a statement that it cannot be estimated.
 
-**Template wording** (to be updated with FY2027 figures):
+> *Template:* IFRS 18, notified by SECP through S.R.O. 2444(I)/2025, is effective for annual periods beginning on or after 1 January 2027. SDL will apply it from 1 July 2027. It introduces operating, investing and financing categories and defined subtotals, without changing recognition or measurement. On the FY2027 figures, operating profit is expected to change by [amount], mainly because [items] will move to investing. Profit for the year is not affected.
 
-> *IFRS 18 Presentation and Disclosure in Financial Statements, notified by SECP through S.R.O. 2444(I)/2025, is effective for annual periods beginning on or after 1 January 2027 and has not been early adopted. SDL will apply it from the year beginning 1 July 2027. IFRS 18 introduces operating, investing and financing categories and defined subtotals, without changing recognition or measurement. Based on the FY2027 figures, operating profit is expected to change by [amount], mainly because [profit on deposits, T-bills and dividends] will move to the investing category. Profit before taxation and profit for the year are not affected.*
+### 4.6 First-application disclosure checklist (FY2028) [M]
+
+- [ ] Title, transitional provisions and nature of the change ([IAS 8.28(a)–(e)][i8])
+- [ ] Line-item adjustments: **not required** ([IFRS 18.C2][i18] relief from IAS 8.28(f))
+- [ ] Earlier-period adjustments and any impracticability ([IAS 8.28(g)–(h)][i8])
+- [ ] C3 line-by-line reconciliation for FY2027 ([18.C3][i18])
+- [ ] Interim reconciliations ([18.C4–C6][i18])
 
 ---
 
@@ -290,84 +327,90 @@ Disclose that IFRS 18 has not been applied, together with any known or reasonabl
 
 ### 5.1 Requirements [M]
 
-**What counts as an MPM.** A subtotal of income and expenses that:
+**Definition.** An MPM is a subtotal of income and expenses that ([18.117][i18]):
 
 - is used in public communications outside the financial statements;
-- communicates management's view of an aspect of performance;
-- is not specified by IFRS 18 ([IFRS 18.117][i18]).
+- communicates management's view of an aspect of the performance of the entity **as a whole**;
+- is not listed in 18.118, and is not specifically required by IFRS Accounting Standards.
 
-**The presumption.** A subtotal used in public communications is presumed to communicate management's view ([IFRS 18.119][i18]). This can be rebutted only with reasonable and supportable information ([IFRS 18.120][i18]).
+**Presumption.** A subtotal used in public communications is presumed to communicate management's view. The presumption can be rebutted only with reasonable and supportable information ([18.119–120][i18]).
 
-**What doesn't count as a public communication.** Oral communications, written transcripts of them and social media posts ([IFRS 18.B119][i18]). Only communications relating to the reporting period count ([IFRS 18.B120–B122][i18]).
+**What counts as a public communication.** Oral communications, their transcripts and social media posts are excluded ([18.B119][i18]). Look at communications for the current period. If the entity routinely issues communications after its financial statements, consider the preceding period's communications too ([18.B120–B122][i18]).
 
-**Excluded subtotals.** These include gross profit, and operating profit before depreciation, amortisation and IAS 36 impairments ([IFRS 18.118][i18]).
+**Disclosure.** All MPMs go in a single note, which must include ([18.122–123][i18]):
 
-**Disclosure.** Disclose all MPMs in one note, including:
+- a statement that the measures may not be comparable with other entities' measures;
+- a description and calculation of each MPM;
+- a reconciliation to the most directly comparable subtotal;
+- the tax and NCI effect of each reconciling item, and how the tax effect was determined.
 
-- a statement that they may not be comparable with other entities' measures;
-- a description and calculation for each MPM;
-- a reconciliation to the most directly comparable specified subtotal;
-- the tax and non-controlling-interest effects of each reconciling item, and how the tax effect was determined ([IFRS 18.122–123][i18]).
+The tax effect may be based on statutory rates, a reasonable pro rata allocation, or another more appropriate method ([18.B141][i18]).
 
-The tax effect may use statutory rates, a reasonable pro rata allocation, or another more appropriate method ([IFRS 18.B141][i18]).
+**Changes.** If a previously disclosed MPM changes or ceases, explain why, and restate comparatives unless impracticable ([18.124–125][i18]).
 
-**Changes.** Any change to an MPM requires an explanation and, unless impracticable, restated comparatives ([IFRS 18.124–125][i18]).
+**Interim reports.** The same disclosures are required ([IAS 34.16A(m)][i34]).
 
-**Interim reports.** MPM disclosures are also required in interim reports ([IAS 34.16A(m)][i34]).
+### 5.2 Decision tree
 
-### 5.2 Steps — identifying MPMs each reporting period
+| # | Question | Yes | No |
+|---|---|---|---|
+| 1 | Is it a subtotal of income and expenses? | Go to 2 | Not an MPM |
+| 2 | Is it in a written public communication for the relevant period (B119–B122)? | Go to 3 | Not an MPM |
+| 3 | Is it listed in 18.118, or required by any IFRS Accounting Standard? | Not an MPM | Go to 4 |
+| 4 | Does it relate to the entity as a whole, rather than a segment only? | Go to 5 | Not an MPM; consider IFRS 8 |
+| 5 | Is there reasonable and supportable evidence that it is not management's view? | Not an MPM; keep the evidence | **MPM: disclose it** |
 
-1. **Collect** the period's written public communications (IR).
-2. **List** every income-and-expense subtotal in them (FRM).
-3. **Test each one** with the decision tree below.
-4. **Record.** Record the results in the MPM register (template 5.4). CFO approves; AC is informed.
+**Steps:**
 
-**Decision tree**
+1. IR collects the period's written communications.
+2. FRM lists every subtotal that appears in them.
+3. Apply the decision tree to each subtotal.
+4. Record the result in the MPM register (template 5.4).
+5. The CFO approves, and the AC is informed.
 
-| Question | If yes | If no |
-|---|---|---|
-| Is it a subtotal of income and expenses? | Next question | Not an MPM |
-| Is it in a written public communication for the period? | Next question | Not an MPM (B119) |
-| Is it specified by IFRS 18 or listed in 18.118? | Not an MPM | Next question |
-| Is there reasonable and supportable evidence that it doesn't reflect management's view? | Not an MPM (record the evidence) | **MPM: disclose it** |
+### 5.3 SDL measures (illustrative)
 
-### 5.3 Application to SDL's measures
-
-| Measure | Amount (FY2026) | Specified subtotal? | Status |
+| Measure | Amount | Specified? | Status |
 |---|---:|---|---|
-| Operating profit on SDL's old definition | 1,845 | No | MPM if SDL keeps publishing it |
-| Historical EBITDA (1,845 + 280 + 20) [SDL-FI §5] | 2,145 | No | MPM if published; retiring it is an MPM change under [18.124][i18] |
-| EBITDA aligned to 18.118(b) (1,665 + 280 + 20) (IA) | 1,965 | Yes, if no IAS 36 impairments | Not an MPM |
+| Operating profit, SDL's old definition | 1,845 | No | MPM if published after adoption |
+| Historical EBITDA (1,845 + 280 + 20) | 2,145 | No | MPM if published after adoption |
+| EBITDA aligned to 18.118(b) (1,665 + 280 + 20; IA4) | 1,965 | Yes | Not an MPM |
 | Adjusted profit after tax | 1,038.9 | No | MPM if published in writing |
 
-Complete the MPM assessment on the written investor materials for each period (Phase 3).
+Retiring the historical measures before adoption is a change in investor communications, not a change under 18.124. That paragraph applies only once a measure has been disclosed as an MPM.
 
 ### 5.4 Template — MPM register
 
-| Measure | Where published | Definition | Nearest specified subtotal | Tax method (B141) | Approved by | Date |
+| Measure | Where published | Definition | Nearest subtotal | Tax method | Approved by | Date |
 |---|---|---|---|---|---|---|
-| | | | | | | |
 
-### 5.5 Worked example — MPM note for adjusted profit after tax
+### 5.5 Worked example — MPM note (IA1, IA3)
 
-> *SDL uses the measure below in its written public communications. It is not specified by IFRS Accounting Standards and may not be comparable with similarly titled measures used by other entities.* **Adjusted profit after tax** is profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management uses it to show profit from recurring operations.
+> *SDL uses the measure below in written public communications. It is not specified by IFRS Accounting Standards and may not be comparable with similarly titled measures used by other entities.* **Adjusted profit after tax** is profit for the year excluding the gain on disposal of vehicles, net of tax.
 
-| Reconciliation ([IFRS 18.123][i18]) | Amount | Income tax effect | NCI effect |
+| Reconciliation ([18.123][i18]) | Amount | Tax effect | NCI |
 |---|---:|---:|---:|
 | Profit for the year | 1,060.0 | | |
-| Less: gain on disposal of delivery vehicles | (30.0) | 8.9 | – |
+| Less: gain on disposal of vehicles | (30.0) | 8.9 | – |
 | **Adjusted profit after tax** | **1,038.9** | | |
 
-**Tax effect:** 30 × (450 ÷ 1,510) = 8.9, a reasonable pro rata allocation under IFRS 18.B141(b). The taxable gain is assumed to equal the accounting gain (IA). SDL has no non-controlling interests.
+**Tax effect:** 30 × (450 ÷ 1,510) = 8.9, using a pro rata allocation (B141(b)). If part of the 450 is a levy (IA1), use only the IAS 12 portion as the base. Use the actual taxable gain (IA3), and recalculate.
 
-### 5.6 Covenant monitoring (Treasury)
+### 5.6 Covenant monitoring
 
 | Basis | EBITDA | Finance costs | Cover | Minimum | Headroom |
 |---|---:|---:|---:|---:|---:|
-| Historical definition | 2,145 | 410 | 5.23× | 4.00× | 1.23× |
+| Historical | 2,145 | 410 | 5.23× | 4.00× | 1.23× |
 | Aligned to 18.118(b) | 1,965 | 410 | 4.79× | 4.00× | 0.79× |
 
-This is a sensitivity only. IFRS 18 does not change the loan agreement, so always recalculate cover on the contractual definition. **[R]** TR should recalculate cover every quarter on the contractual definition.
+IFRS 18 does not amend loan agreements.
+
+**Treasury checklist:**
+
+- [ ] Obtain the signed agreement, with its EBITDA and finance-cost definitions and any frozen-GAAP clause
+- [ ] List permitted adjustments and testing dates
+- [ ] Recalculate cover each quarter on the contractual definition
+- [ ] Seek lender confirmation where the definition is ambiguous
 
 ---
 
@@ -377,35 +420,40 @@ This is a sensitivity only. IFRS 18 does not change the loan agreement, so alway
 
 | Change | Reference |
 |---|---|
-| The indirect method starts from operating profit or loss | [IAS 7.18(b), 20][i7] |
+| The indirect method starts from operating profit | [IAS 7.18(b), 20][i7] |
 | Interest and dividends received and paid are each presented separately | [IAS 7.31][i7] |
-| Dividends paid are financing | [IAS 7.33A][i7] |
-| Without a specified main business activity: interest paid is financing; interest and dividends received are investing | [IAS 7.34A][i7] |
-| With one: cash flows follow the IFRS 18 classification of the related income or expense, with a policy choice where a total is split across categories | [IAS 7.34B–34D][i7] |
-| Overdrafts are cash equivalents only if repayable on demand and an integral part of cash management | [IAS 7.8][i7] |
-| These amendments apply when IFRS 18 is applied | [IAS 7.64][i7] |
+| Dividends paid → financing | [IAS 7.33A][i7] |
+| Without a specified main business activity: interest paid → financing; interest and dividends received → investing | [IAS 7.34A][i7] |
+| With one: follow the IFRS 18 classification, with a policy choice where a total is split across categories | [IAS 7.34B–34D][i7] |
+| Overdrafts are cash equivalents only if repayable on demand and integral to cash management | [IAS 7.8][i7] |
+| Effective when IFRS 18 is applied | [IAS 7.64][i7] |
 
-### 6.2 Steps
+### 6.2 Indirect-method conversion checklist
 
-1. **Start** the cash flow from operating profit.
-2. **Remove** the finance cost, investment income and associate adjustments.
-3. **Move** interest paid to financing; interest and dividends received to investing.
-4. **Check** that net cash movement is unchanged.
-5. **Restate** FY2027 and each FY2027 interim period.
+| Adjustment in the current model | Under amended IAS 7 |
+|---|---|
+| Starting point: profit before taxation | **Replace** with operating profit |
+| Add-back of finance costs | **Remove**: already below operating profit |
+| Deduction of investment income | **Remove**: in the investing category |
+| Deduction of share of associate | **Remove**: in the investing category |
+| Depreciation and amortisation | **Retain** |
+| Gain or loss on disposal of operating assets | **Retain**; proceeds stay in investing |
+| Working capital movements | **Retain** |
+| Income tax paid | **Retain** in operating; the tax expense is outside operating profit ([IAS 7.20][i7]) |
+| Interest paid / interest and dividends received | **Move** to financing / investing |
+| **Control** | Net cash movement unchanged |
 
-### 6.3 Worked example — FY2026 (supplied lines only)
+### 6.3 Worked example — FY2026 (supplied lines)
 
-| Cash flow [SDL-FI §4] | Amount | IAS 1 (SDL now) | IFRS 18 | Δ Operating | Δ Investing | Δ Financing |
+| Cash flow [SDL-FI §4] | Amount | Existing IAS 7 classification | Amended IAS 7 | Δ Operating | Δ Investing | Δ Financing |
 |---|---:|---|---|---:|---:|---:|
 | Interest paid | (395) | Operating | Financing | +395 | – | (395) |
 | Interest received | 135 | Operating | Investing | (135) | +135 | – |
 | Dividends received | 40 | Operating | Investing | (40) | +40 | – |
 | Dividends paid | (300) | Financing | Financing | – | – | – |
-| **Net change** | | | | **+220** | **+175** | **(395)** |
+| **Net** | | | | **+220** | **+175** | **(395)** |
 
-The changes net to nil. **Starting-point bridge:** 1,510 + 410 − 75 − 180 = 1,665.
-
-The example uses only the cash flow lines that change category. A full illustrative statement of cash flows and balance sheet is given in Paper Appendix D, for illustration only.
+Net nil. Bridge: 1,510 + 410 − 75 − 180 = 1,665. Paper Appendix D has an illustrative full statement.
 
 ---
 
@@ -415,66 +463,58 @@ The example uses only the cash flow lines that change category. A full illustrat
 
 | Requirement | Reference |
 |---|---|
-| In the first year, condensed interims present each heading expected in the annual statements and the subtotals required by IFRS 18.69–74, despite IAS 34.10 | [IFRS 18.C4][i18]; [IAS 34.10][i34] |
-| Reconcile each profit or loss line item for the comparative periods, current and cumulative, as part of IAS 34.16A(a) | [IFRS 18.C5][i18] |
+| In the first year, interims present the expected annual headings and the 18.69–74 subtotals, despite IAS 34.10 | [IFRS 18.C4][i18]; [IAS 34.10][i34] |
+| Reconcile each profit or loss line item for the comparative periods, current and cumulative | [IFRS 18.C5][i18] |
 | Current-period reconciliations are optional | [IFRS 18.C6][i18] |
-| MPM disclosures in interims | [IAS 34.16A(m)][i34] |
+| MPM disclosures | [IAS 34.16A(m)][i34] |
 | Interim transition follows IFRS 18.C4–C6 | [IAS 34.61][i34] |
+| Periods to present, statement by statement | [IAS 34.20][i34] |
 
-### 7.2 FY2028 interim calendar
+### 7.2 FY2028 comparative calendar (IAS 34.20)
 
-| Interim report | Comparative periods to reconcile (restated FY2027) |
-|---|---|
-| Quarter to 30 Sep 2027 | Quarter to 30 Sep 2026 |
-| Half-year to 31 Dec 2027 | Quarter to 31 Dec 2026, and six months to 31 Dec 2026 |
-| Quarter to 31 Mar 2028 | Quarter to 31 Mar 2027, and nine months to 31 Mar 2027 |
+| Interim | Financial position | Profit or loss (restated comparatives) | Changes in equity / cash flows (year to date) |
+|---|---|---|---|
+| Q1, to 30 Sep 2027 | 30 Sep 2027 vs 30 Jun 2027 | Q1 FY2027 | 3 months to 30 Sep 2026 |
+| H1, to 31 Dec 2027 | 31 Dec 2027 vs 30 Jun 2027 | Q2 FY2027 and 6 months to 31 Dec 2026 | 6 months to 31 Dec 2026 |
+| Q3, to 31 Mar 2028 | 31 Mar 2028 vs 30 Jun 2027 | Q3 FY2027 and 9 months to 31 Mar 2027 | 9 months to 31 Mar 2027 |
 
 ### 7.3 Steps for each interim
 
-1. **Restate the comparatives:** the comparative quarter and the cumulative period, from the tagged FY2027 ledger.
-2. **Present the new format:** the categories and the three subtotals.
-3. **Reconcile** under C5 (template 3.4, per period).
-4. **Disclose MPMs** published for the period (Section 5).
-5. **Restate cash flow comparatives** (Section 6).
-6. **Review and approve.** FRM prepares, CFO reviews, AC approves. Transmit under section 237.
+1. **Restate** the 7.2 comparatives from the tagged ledger.
+2. **Present** categories and subtotals; prepare C5 reconciliations (template 3.4).
+3. **Disclose** the period's MPMs; restate cash flow comparatives.
+4. **Review:** FRM prepares and the CFO reviews. At the half-year only, the EA performs a limited-scope review.
+5. **Approve:** the AC reviews and recommends, the Board approves, and the chief executive, a director and the CFO sign.
+6. **File:** CS transmits to SECP within 30 days (Q1, Q3) or 60 days (Q2), posts the statements on the website, files with the Registrar and keeps the evidence ([SECP guidance][secpq]).
 
 ---
 
 ## 8. Implementation and compliance checklist
 
-### 8.1 Project checklist
+### 8.1 Project
 
-- [ ] Q1–Q2 FY2027 account-level data archived before 31 Dec 2026
-- [ ] Specified main business activity assessed and documented ([18.49][i18])
-- [ ] The 140 split between cash and cash equivalents and other investments documented ([18.53, B39][i18])
-- [ ] Expense-presentation assessment signed off ([18.78–82][i18])
-- [ ] Chart of accounts tagged, split and locked
-- [ ] Expenses by nature captured by functional line ([18.83][i18])
-- [ ] IAS 36 impairments and any reversals identified
-- [ ] MPM register set up; decision tree applied ([18.117–120, B119][i18])
-- [ ] EBITDA definition approved; investors briefed (2,145 → 1,965)
-- [ ] Cash flow model starts from operating profit ([IAS 7.18(b)][i7])
-- [ ] Q1–Q3 FY2027 dry runs completed and agreed with the EA
-- [ ] IAS 8.30–31 disclosure in the FY2027 statements
-- [ ] FY2027 restated; C3 reconciliation prepared
-- [ ] Interim comparatives restated for all three FY2028 interims
+- [ ] Phases 0–6 (1.4) completed and evidenced
+- [ ] IA1–IA6 replaced by actual analysis (10.3)
+- [ ] Main-business-activity, expense-presentation and aggregation memos ([18.49, 78–82, 19, 41–43][i18])
+- [ ] Nature-by-function data, including IFRS 2 and reversals ([18.83][i18])
+- [ ] MPM register; loan definitions (5.6); cash flow model (6.2)
+- [ ] IAS 8.30–31 disclosure; C3 reconciliation; first-application checklist (4.6)
 
-### 8.2 Compliance checklist for each set of financial statements
+### 8.2 Every set of financial statements
 
-| # | Check | Reference | Done |
+| # | Check | Reference | ☐ |
 |---|---|---|---|
-| 1 | Five categories applied | [18.47][i18] | ☐ |
-| 2 | Three subtotals presented | [18.69][i18] | ☐ |
-| 3 | No "other" labels that obscure material items | [18.41–43, B82][i18] | ☐ |
-| 4 | Function lines described; cost of sales presented | [18.82][i18] | ☐ |
-| 5 | Expenses-by-nature note complete, including reversals and non-operating lines | [18.83][i18] | ☐ |
-| 6 | MPM note complete, with the comparability statement | [18.122–123][i18] | ☐ |
-| 7 | MPM changes explained and comparatives restated | [18.124–125][i18] | ☐ |
-| 8 | Minimum balance sheet line items presented | [18.103][i18] | ☐ |
-| 9 | OCI in two categories | [18.88–89][i18] | ☐ |
-| 10 | Cash flow starts from operating profit; interest and dividends classified correctly | [IAS 7.18(b), 33A, 34A][i7] | ☐ |
-| 11 | First year only: C3 / C5 reconciliations | [18.C3, C5][i18] | ☐ |
-| 12 | Golden rule: profit before taxation, profit for the year and net cash unchanged on restatement | Manual §3 | ☐ |
+| 1 | Five categories and three subtotals | [18.47, 69][i18] | ☐ |
+| 2 | Labels faithful; "other" justified; no offsetting | [18.43–44, B24–B26][i18] | ☐ |
+| 3 | Functional lines described; nature note complete | [18.82–83][i18] | ☐ |
+| 4 | MPM note complete; changes explained | [18.122–125][i18] | ☐ |
+| 5 | Balance sheet line items and classification | [18.96–104][i18] | ☐ |
+| 6 | OCI in two categories | [18.88–89][i18] | ☐ |
+| 7 | Cash flows start from operating profit; interest and dividends correctly classified | [IAS 7.18(b), 33A, 34A][i7] | ☐ |
+| 8 | Compliance and going-concern statements | [IAS 8.6B, 6K–6L][i8] | ☐ |
+| 9 | First year: C3, C5 and IAS 8.28 disclosures | [18.C2–C5][i18]; [IAS 8.28][i8] | ☐ |
+| 10 | Reconciliation rules (Section 0.1) met | Manual 0.1 | ☐ |
+| 11 | Board approval, signing and transmission | ss.232, 237 | ☐ |
 
 ---
 
@@ -482,55 +522,62 @@ The example uses only the cash flow lines that change category. A full illustrat
 
 | Term | Meaning | Reference |
 |---|---|---|
-| Operating profit | Defined subtotal: total of the operating category | [18.69(a)][i18] |
-| Profit before financing and income taxes | Defined subtotal after the investing category | [18.69(b), 73][i18] |
+| CCE | Cash and cash equivalents | [IAS 7.8][i7] |
+| C3 / C5 | First-year line-item reconciliations (annual / interim) | [18.C3, C5][i18] |
+| EBITDA | SDL's measure: operating profit plus depreciation and amortisation. Not an MPM if it equals the 18.118(b) subtotal | [18.118(b)][i18] |
+| ED/2026/2 | IASB proposal on tax charges that substitute for income taxes [P] | [IASB ED][ed] |
+| Levy | A tax charge outside IAS 12, e.g. minimum tax in excess of the IAS 12 amount | [ICAP guidance][icapg] |
 | MPM | Management-defined performance measure | [18.117][i18] |
-| Public communications | Written communications outside the financial statements; excludes oral communications, their transcripts and social media posts | [18.B119][i18] |
-| C3 / C5 reconciliations | First-year line-item reconciliations (annual / interim) | [18.C3, C5][i18] |
-| Levy | Non-income tax charge, e.g. minimum tax above the normal rate, under ICAP guidance | [ICAP guidance][icapg] |
-| ED/2026/2 | IASB proposal on tax charges that substitute for income taxes [P] | [IASB ED/2026/2][ed] |
-| (IA) | Illustrative assumption used in the worked examples | Paper Appendix C |
+| NCI | Non-controlling interests | [18.76][i18] |
+| OCI | Other comprehensive income | [18.88][i18] |
+| Operating profit | Defined subtotal: the total of the operating category | [18.69(a)][i18] |
+| Public communications | Written communications outside the financial statements; excludes oral communications, transcripts and social media | [18.B119][i18] |
+| Retrospective application | Restating comparatives as if IFRS 18 had always applied | [18.C2][i18] |
+| Specified main business activity | Investing in assets, or financing customers, as a main business activity | [18.49][i18] |
+| WPPF | Workers' Profit Participation Fund: a profit-sharing employee benefit | [IAS 19.9(c)][i19] |
+| WWF | Workers' Welfare Fund: a statutory contribution, classified as operating (IA6) | [18.52][i18] |
 
 ---
 
 ## 10. References, limitations and unresolved matters
 
-### 10.1 Consistency with the Paper
+**Word count:** 4,454 (all text after the header, including tables; excludes link definitions).
 
-Figures agree with Paper v1.1: operating profit 1,665; profit before financing and income taxes 1,920; profit before taxation 1,510; profit for the year 1,060; WPPF 39.8 and WWF 30.2; employee benefits 1,189.8; EBITDA 2,145 and 1,965; adjusted profit after tax 1,038.9; cash reclassification +220 / +175 / (395); covenant cover 5.23× and 4.79×.
+### 10.1 Consistency with the Paper (v1.1, commit 986e612)
 
-**Discrepancies flagged for review:** None. The WWF base was checked against the law by the engagement lead, and the Appendix D scenario figures are for illustration only.
+All figures (1,665; 1,920; 1,510; 1,060; 39.8/30.2; 1,189.8; 2,145/1,965; 1,038.9; +220/+175/(395); 5.23×/4.79×), classifications and dates agree with the Paper.
 
-### 10.2 Limitations and unresolved matters
-
-| # | Matter | Effect |
+| # | Difference from the Paper | Resolution |
 |---|---|---|
-| 1 | All SDL figures are illustrative | They explain presentation and disclosure; replace them with actual figures when applying the manual |
-| 2 | IASB ED/2026/2 on tax charges that substitute for income taxes is a proposal [P] | May change where levies such as minimum tax are presented; IFRS 18.67 applies until it is finalised |
-| 3 | Links open each standard rather than the exact paragraph | Paragraph numbers are given with every link |
-| 4 | ICAP minimum-tax guidance cited by circular number and date; its PDF could not be opened to give a page reference | Check the page reference when the PDF is accessible |
+| 1 | The manual's reconciliation rules allow profit before taxation to change if a levy is reclassified; the Paper's executive summary says it does not change | The manual is more precise under IA1. Update the Paper |
+| 2 | The manual adds IAS 8.6B/6K–6L, IAS 8.28, IAS 34.20 and the s.232/237 procedures | Additions only; no conflict |
+| 3 | ICAP guidance §C1, p.5 (two accounting approaches) is cited from the independent review; the preparer could not open the PDF | Verify before approval |
 
-### 10.3 References
+### 10.2 Proposals not yet in force
 
-| Source | Paragraphs / pages | Link |
-|---|---|---|
-| IFRS 18 (2026 issued text) | 16–17, B30–B41, 41–43, 47, 49–53, 55–61, 64–69, 73, 75–83, 88–89, 96–103, 107, 113, 117–125, B16–B28, B39, B54, B65–B76, B82, B119–B122, B141, C1–C6 | [ifrs.org][i18] |
-| IAS 7 | 8, 18(b), 20, 31, 33A, 34A–34D, 64 | [ifrs.org][i7] |
-| IAS 8 | 28(f), 30–31 | [ifrs.org][i8] |
-| IAS 19 | 9(c) | [ifrs.org][i19] |
-| IAS 33 | 73B–73C | [ifrs.org][i33] |
-| IAS 34 | 10, 16A(a), 16A(m), 61 | [ifrs.org][i34] |
-| IFRS 8 | 2, 23(f), 36D | [ifrs.org][if8] |
-| IASB IFRS 18 standard page | IAS 1 paragraphs relocated | [ifrs.org][stdpage] |
-| BDO *IFR Bulletin 2024/04* | Section 2 | [bdo.global][bdo] |
-| SECP S.R.O. 2444(I)/2025, 12 Dec 2025 | Whole notification | [secp.gov.pk][sro] |
-| Companies Act, 2017 | ss. 225, 237 | [Act][ca]; [SECP guidance][secpq] |
-| ICAP, *Reports of the Boards 2025* | pp. 162–163 | [icap.org.pk][icapr] |
-| ICAP IAS 12 guidance on minimum and final taxes | Circular 7, 15 May 2024 | [icap.net.pk][icapg] |
-| IASB ED/2026/2 [P] | December 2026; comments due 9 Apr 2027 | [IASB ED (PDF)][ed]; [IASB news][edn] |
-| SDL technical paper v1.1 | All sections | Repository file `SDL_IFRS18_Transition_Paper.md` |
+IASB ED/2026/2 (December 2026; comments due by 9 April 2027) would classify in the income taxes category any tax charges that directly substitute for income taxes ([IASB ED][ed]; [IASB news][edn]). IFRS 18.67 applies unchanged until any amendment is finalised.
 
-**Word count: 4,437 words.** Method: all instructional text, including tables, templates and checklists. Excludes the document header, this reference list and link definitions.
+### 10.3 Outstanding matters register
+
+| # | Matter | Impact | Evidence needed | Owner | Target | Status |
+|---|---|---|---|---|---|---|
+| 1 | FY2027 actual figures | Restatement | FY2027 ledger | FRM | Sep 2027 | Pending (FY2027 not yet closed) |
+| 2 | Minimum tax / levy split (IA1) | Profit before taxation, operating profit, EBITDA, MPM tax effect | Tax computation; ICAP §C1 policy | TM | Phase 1 | Illustrative; scoped out of the Paper |
+| 3 | WPPF/WWF computations; WWF's IAS 12 status (IA2, IA6) | Employee benefits; operating profit | Statutory computations | TM | Phase 1 | Treated as final by the engagement lead |
+| 4 | Taxable vehicle gain (IA3) | Adjusted profit after tax | Tax fixed-asset register | TM | Phase 3 | Treated as final by the engagement lead |
+| 5 | IAS 36 impairments (IA4) | EBITDA of 1,965 | Impairment review | FRM | Phase 5 | Illustrative |
+| 6 | Main business activity; composition of T-bills (IA5) | Classification | Assessment memo | CFO | Phase 1 | Illustrative |
+| 7 | Functional allocation of expenses by nature | IFRS 18.83 note | Cost-centre data | MA | Phase 2 | Pending |
+| 8 | Written investor communications | MPM identification | IR materials | IR | Phase 3 | Timing matter |
+| 9 | Contractual EBITDA definition | Covenant | Loan agreement | TR | Phase 3 | Scoped out of the Paper; checklist in 5.6 |
+| 10 | Full balance sheet and cash flow statement | Full comparative reconciliation | FY2027 statements | FRM | Sep 2027 | Pending |
+| 11 | ED/2026/2 [P] | Income taxes category | IASB final amendments | TM | Ongoing | Monitor |
+
+### 10.4 Response to the independent review
+
+- **Adopted:** findings 1, 3, 6–11, 13, 15–17, 19–22 and 24–26, and the citation corrections.
+- **Partly adopted:** 2, 4 and 5 (labelled IA1–IA3; finalised by the engagement lead for illustration); 12 (template only; no SDL balances); 18 (generic checklist; SDL lender confirmation out of scope); 23 (condensed, retained on instruction).
+- **Not adopted:** 14 (capitalised amounts; not supported by a verified IFRS 18 paragraph).
 
 [i18]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
 [i7]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
@@ -539,12 +586,9 @@ Figures agree with Paper v1.1: operating profit 1,665; profit before financing a
 [i33]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias33.html
 [i34]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
 [if8]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs8.html
-[stdpage]: https://www.ifrs.org/content/ifrs/home/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html
 [ed]: https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
 [edn]: https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/
 [sro]: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 [ca]: https://download1.fbr.gov.pk/Docs/202010512102039492CompaniesAct,2017.pdf
 [secpq]: https://www.secp.gov.pk/company-formation/running-a-company/accounts/
-[icapr]: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 [icapg]: http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf
-[bdo]: https://www.bdo.global/getmedia/3a3d934d-280d-4477-a281-4a7c9af65dcb/IFRB-2024_04_IFRS-18-Presentation-and-Disclosure-in-Financial-Statements.pdf
