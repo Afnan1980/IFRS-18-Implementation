@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Prepared for** | Chief Financial Officer and Financial Reporting Team, SDL |
-| **Status** | DRAFT v0.4 for internal review. Not approved. |
+| **Status** | DRAFT v0.5 for internal review. Not approved. |
 | **Date** | 13 December 2026 |
 | **Company data** | SDL financial information and reporting profile for the year ended 30 June 2026 (supplied by SDL, file `SDL_financials_summary.doc`), referred to as **[SDL-FI]** |
 | **Convention** | **[M]** = mandatory requirement of a standard or law. **[R]** = recommendation of this paper. All amounts are in Rs million. |
@@ -24,7 +24,7 @@ IFRS 18 *Presentation and Disclosure in Financial Statements* replaces IAS 1 ([I
 - **EBITDA:** On the standard definition (IFRS 18 operating profit plus depreciation and amortisation), EBITDA is **1,965**. That is an IFRS 18.118(b) subtotal, not a management-defined performance measure (MPM). Adjusted profit after tax remains an MPM (draft note in 5.5).
 - **Covenant:** Coverage is **4.79×** against the 4.00× minimum, down from 5.23× on the old definition.
 
-**Decisions needed now:** (i) Confirm the proposed classifications (Section 5). (ii) Supply the missing data listed in Section 9. (iii) Confirm that the lender accepts the standard EBITDA definition. (iv) Ask SECP/ICAP whether early adoption is permitted in Pakistan.
+**Decisions needed now:** (i) Confirm the proposed classifications (Section 5). (ii) Supply the missing data listed in Section 9. (iii) Confirm that the lender accepts the standard EBITDA definition. (iv) Split the 450 tax charge between IAS 12 tax and minimum-tax levy.
 
 ---
 
@@ -49,7 +49,7 @@ SECP then issued **S.R.O. 2444(I)/2025 dated 12 December 2025** under section 51
 | Matter | Position | Status |
 |---|---|---|
 | Mandatory for SDL **[M]** | Year beginning 1 July 2027 (FY2028) | Verified, S.R.O. 2444(I)/2025 |
-| Early adoption in Pakistan | The S.R.O. says nothing on early adoption; IFRS 18.C1 permits it | **Unresolved:** clarification to be sought (Section 9) |
+| Early adoption in Pakistan | The S.R.O. says nothing on early adoption, and IFRS 18.C1 permits it. Per the engagement lead, SECP, ICAP and SDL's lenders have expressed no preference | Not prohibited; decision for SDL (see Section 8) |
 | ICAP adoption-status web page | Still showed IFRS 18 as "not yet notified" (as at 31 July 2024) ([ICAP adoption status](https://temp.icap.org.pk/standards/ifrsadoption)) | Outdated: the S.R.O. above supersedes it |
 
 ---
@@ -149,13 +149,13 @@ SDL distributes packaged food and personal care products [SDL-FI §2]. Nothing s
 | Dividends from listed shares | 40 | Other income (operating) | **Investing** | IFRS 18.53(c) |
 | Gain on disposal of delivery vehicles | 30 | Other income | Operating | IFRS 18.52 [^2] |
 | Scrap sales | 100 | Other income | Operating | IFRS 18.52 |
-| WPPF (5%) | (50) | Other expenses | Operating; employee benefit | IFRS 18.52; [IAS 19.9(c)](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html) [^3] |
-| WWF (2%) | (20) | Other expenses | Operating (provisional) | IFRS 18.52, 67 [^3] |
+| WPPF (5%) | (39.8) | Other expenses | Operating; employee benefit | IFRS 18.52; [IAS 19.9(c)](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html) [^3] |
+| WWF (2%) | (30.2) | Other expenses | Operating (provisional) | IFRS 18.52, 67 [^3] |
 | Exchange loss on supplier payable | (25) | Other expenses | Operating | IFRS 18.B65–B66 [^4] |
 | Interest on running finance and term loan | (350) | Finance costs | Financing | IFRS 18.59–60 |
 | Interest on lease liabilities | (60) | Finance costs | Financing | IFRS 18.61, B54 |
 | Share of profit of associate | 75 | Below finance costs | **Investing** | IFRS 18.53(a) |
-| Taxation | (450) | Taxation | Income taxes | IFRS 18.67 [^5] |
+| Taxation, including minimum tax | (450) | Taxation | Income taxes for the IAS 12 portion only; any minimum-tax levy goes outside this category | IFRS 18.67 [^5] |
 
 ### 5.2 Illustrative IFRS 18 statement of profit or loss — year ended 30 June 2026 (dry run)
 
@@ -168,7 +168,7 @@ SDL distributes packaged food and personal care products [SDL-FI §2]. Nothing s
 | Administrative expenses | (620) | – | (620) | Operating |
 | Other income | 310 | (310) | – | |
 | Other operating income (scrap sales, gain on vehicle disposal) [^6] | – | 130 | 130 | Operating |
-| Other expenses / Other operating expenses (WPPF 50, WWF 20, exchange loss 25) [^6] | (95) | – | (95) | Operating |
+| Other expenses / Other operating expenses (WPPF 39.8, WWF 30.2, exchange loss 25) [^6] | (95) | – | (95) | Operating |
 | **Operating profit** | **1,845** | **(180)** | **1,665** | Subtotal [M] |
 | Share of profit of associate | 75 | – | 75 | Investing |
 | Investment income (bank deposits and T-bills 140; dividends 40) | – | 180 | 180 | Investing |
@@ -213,7 +213,8 @@ This table is a **dry run** on FY2026. The comparative period that must be resta
 | A4 | Creditors and other payables = 35 days of sales | SDL instruction | 18,000 × 35/365 = **1,726.0** |
 | A5 | Accrued profit and accrued mark-up = income/expense less cash received/paid | [SDL-FI §3–4] | 140 − 135 = **5.0**; 410 − 395 = **15.0** |
 | A6 | Taxation of 450 unpaid at year-end (no advance-tax data) | Assumption | Liability **450.0** |
-| A7 | All other assets, liabilities and funding (PP&E, associate, investments, borrowings, leases, share capital) are charged to equity/reserves | SDL instruction | Balancing figure **195.0** |
+| A7 | All other assets, liabilities and funding (PP&E, associate, investments, borrowings, leases, share capital) are charged to equity/reserves | SDL instruction | Balancing figure **223.5** |
+| A8 | One delivery vehicle: cost 7.5, bought on day 1, depreciated at 20% (1.5) to a carrying amount of 6.0, sold at year-end for a gain of 30 | SDL data [SDL-FI Note 1] | Proceeds **36.0** [^11] |
 
 ### 5.3B Illustrative statement of cash flows — year ended 30 June 2026
 
@@ -239,30 +240,32 @@ This table is a **dry run** on FY2026. The comparative period that must be resta
 | **Investing activities** | | | |
 | Interest received | – | 135.0 | IAS 7.34A |
 | Dividends received | – | 40.0 | IAS 7.34A |
-| **Net cash from investing activities** | **–** | **175.0** | |
+| Purchase of delivery vehicle (A8) | (7.5) | (7.5) | |
+| Proceeds from disposal of delivery vehicle (A8) | 36.0 | 36.0 | |
+| **Net cash from investing activities** | **28.5** | **203.5** | |
 | **Financing activities** | | | |
 | Interest paid | – | (395.0) | IAS 7.34A |
 | Dividends paid | (300.0) | (300.0) | IAS 7.33A |
 | **Net cash used in financing activities** | **(300.0)** | **(695.0)** | |
-| **Net decrease in cash and cash equivalents** | **(705.6)** | **(705.6)** | Reconciles |
-| Opening / closing cash and cash equivalents | – / (705.6) | – / (705.6) | IAS 7.8 [^10] |
+| **Net decrease in cash and cash equivalents** | **(677.1)** | **(677.1)** | Reconciles |
+| Opening / closing cash and cash equivalents | – / (677.1) | – / (677.1) | IAS 7.8 [^10] |
 
 ### 5.3C Illustrative statement of financial position and changes in equity — 30 June 2026
 
 | Statement of financial position | Rs m | | Changes in equity | Rs m |
 |---|---:|---|---|---:|
 | Inventories | 2,367.1 | | Opening balance (A1) | – |
-| Trade debts | 1,479.5 | | Balancing equity/reserves (A7) | 195.0 |
+| Trade debts | 1,479.5 | | Balancing equity/reserves (A7) | 223.5 |
 | Accrued profit on deposits | 5.0 | | Profit for the year | 1,060.0 |
 | **Total assets** | **3,851.6** | | Dividends paid | (300.0) |
-| Creditors and other payables | 1,726.0 | | **Closing equity** | **955.0** |
+| Creditors and other payables | 1,726.0 | | **Closing equity** | **983.5** |
 | Accrued mark-up | 15.0 | | | |
 | Taxation | 450.0 | | | |
-| Running finance (cash and cash equivalents) | 705.6 | | | |
-| **Total liabilities** | **2,896.6** | | | |
-| **Net assets = equity** | **955.0** | | | |
+| Running finance (cash and cash equivalents) | 677.1 | | | |
+| **Total liabilities** | **2,868.1** | | | |
+| **Net assets = equity** | **983.5** | | | |
 
-The cash flow statement gives the same net cash movement (705.6) on both bases. It ties to the balance sheet, and the balance sheet balances. Because A7 places all unsupplied items in equity, the balance sheet is a working-capital illustration, not SDL's actual position.
+The cash flow statement gives the same net cash movement (677.1) on both bases. It ties to the balance sheet, and the balance sheet balances. Because A7 places all unsupplied items in equity, the balance sheet is a working-capital illustration, not SDL's actual position.
 
 ### 5.4 Expenses by nature note (IFRS 18.83) — draft template
 
@@ -270,11 +273,11 @@ The cash flow statement gives the same net cash movement (705.6) on both bases. 
 |---|---:|---:|---:|---:|---:|
 | Depreciation (incl. delivery vehicles in distribution) | 280 | n.a. | n.a. | n.a. | – |
 | Amortisation (software, in administration) | 20 | – | – | n.a. | – |
-| Employee benefits | 1,200 | n.a. | n.a. | n.a. | 50 (WPPF) |
+| Employee benefits | 1,189.8 | n.a. | n.a. | n.a. | 39.8 (WPPF) |
 | Impairment losses (IAS 36) | Nil reported | – | – | – | – |
 | Inventory write-downs | 45 | 45 [^7] | – | – | – |
 
-Employee benefits of 1,200 comprise 1,150 within the functional lines [SDL-FI Note 4] and WPPF of 50 within other operating expenses. *n.a.* means SDL has not analysed the amount by functional line. IFRS 18.83 **[M]** requires that analysis, so building it is an implementation action (Phase 2). These amounts are not added again to the functional totals.
+Employee benefits of 1,189.8 comprise 1,150 within the functional lines [SDL-FI Note 4] and WPPF of 39.8 within other operating expenses. *n.a.* means SDL has not analysed the amount by functional line. IFRS 18.83 **[M]** requires that analysis, so building it is an implementation action (Phase 2). These amounts are not added again to the functional totals.
 
 ### 5.5 EBITDA, MPM note and covenant
 
@@ -354,19 +357,19 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 - [x] EBITDA definition decided (standard, 1,965); tax-effect method B141(b) chosen
 - [ ] Loan agreement EBITDA definition obtained
 - [ ] FY2027 IFRS 18 tagging operational for all quarters
-- [ ] SECP/ICAP view on early adoption obtained
+- [x] SECP/ICAP/lender view on early adoption: no stated preference
 - [ ] External auditor consulted on classifications and the MPM note
 
 ---
 
 ## 8. Recommendations [R]
 
-1. **Do not adopt early** unless SECP or ICAP confirms in writing that early adoption is permitted.
+1. **Do not adopt early.** It is not prohibited, but SDL's FY2027 data is not yet in IFRS 18 format.
 2. **Use descriptive captions** in place of "Other income" and "Other expenses", consistent with IFRS 18.41–43.
 3. **Use standard EBITDA (1,965) consistently** in investor briefings from FY2027, and explain the change from 2,145.
 4. **Agree the EBITDA definition with the lender now.** Headroom on the standard basis is 0.79×.
 5. **Start capturing FY2027 data in IFRS 18 format immediately**, as the comparative year is already under way.
-6. **Monitor the IASB's work on non-income taxes** before finalising where WWF and any minimum-tax levies are presented.
+6. **Split the 450 between IAS 12 tax and minimum-tax levy** under ICAP's guidance, and monitor the IASB's work on non-income taxes before finalising where the levy and WWF are presented.
 
 ---
 
@@ -377,13 +380,13 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 | 1 | SDL's statement of profit or loss data covers FY2026 only; FY2027 comparatives are not yet available | Section 5 is a dry run, not the C3 reconciliation | Repeat at FY2027 close |
 | 2 | Balance sheet built on SDL's instructed assumptions A1–A7 (working-capital days, first year of operations, balancing figure to equity) | Statements in 5.3B–5.3C are illustrative; the negative cash (705.6) reflects unsupplied funding inflows | Assumptions **confirmed by engagement lead, 14 Dec 2026**; replace with actual balances when available |
 | 3 | Expenses by nature not split by functional line (SDL supplied totals only; accepted for this paper) | IFRS 18.83 analysis to be built in Phase 2 | Implementation action |
-| 4 | WPPF (5%) and WWF (2%) of profit before tax would give 105.7 (7% × 1,510), but SDL reports 70. The 70 is split 50:20 in the 5:2 ratio to preserve the original figure | The split is indicative; the calculation base differs from PBT | SDL to confirm the base used (e.g. after other adjustments) |
-| 5 | Composition of the 450 taxation charge (e.g. minimum or final taxes) unknown | Possible effect on the income tax category | SDL tax team to confirm [^5] |
+| 4 | WPPF/WWF worked back from 70: WWF 2% × 1,510 = 30.2; WPPF = residual 39.8 (base 796, after excluding non-operating items) | Allocation indicative; presentation unaffected | Confirmed by engagement lead, 14 Dec 2026 |
+| 5 | The 450 includes minimum tax (confirmed). The split between IAS 12 tax and levy is not supplied | Income taxes category and MPM tax rate (B141(b)) may change | SDL tax team to compute under ICAP guidance [^5] |
 | 6 | The IASB had not finalised its approach to non-income taxes as at its June 2026 meeting; later developments not verified | WWF and levy presentation uncertain | Monitor ([IASB AP12, June 2026, paras 1–2](https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf)) |
 | 7 | Vehicle gain tax effect (8.9): each vehicle cost Rs 7.5m, bought on day 1, so the cap equals cost and does not bind [^11] | Taxable gain 30 per SDL instruction; s.22(8) point remains | Confirmed by engagement lead, 14 Dec 2026 |
 | 7A | Inventory days applied to cost of sales and creditor days to sales (as instructed); tax assumed unpaid | Working-capital figures would change on other bases | **Confirmed by engagement lead, 14 Dec 2026** |
 | 8 | Loan agreement EBITDA definition not supplied; standard definition applied per SDL instruction | Covenant result (4.79×) is indicative | Treasury to confirm with the lender |
-| 9 | S.R.O. 2444(I)/2025 is silent on early adoption | Early-adoption permissibility in Pakistan unconfirmed | Seek SECP/ICAP clarification |
+| 9 | S.R.O. 2444(I)/2025 silent on early adoption; SECP, ICAP and lenders have no stated preference (per engagement lead) | Early adoption not prohibited | Resolved, 14 Dec 2026 |
 | 10 | Main-business-activity assessment and T-bill classification assumed (see 5.1) | Classification would change if the assumption is wrong | CFO confirmation |
 | 11 | ICAP adoption-status web page outdated | Conflicts with SECP S.R.O. | S.R.O. treated as authoritative |
 | 12 | All citations and paragraph references checked against primary sources by the engagement lead | Resolved | Verified 14 Dec 2026 |
@@ -396,15 +399,15 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 
 [^1]: Income from cash and cash equivalents is investing (IFRS 18.B39). T-bills that are not cash equivalents fall under 53(c). Document the split.
 [^2]: The vehicles are used in operations and do not earn an independent return.
-[^3]: Rates per SDL: WPPF 5% and WWF 2% of profit before tax. WPPF is a profit-sharing cost and therefore a short-term employee benefit (IAS 19.9(c)); it is included in the IFRS 18.83 employee benefits total. Whether WWF is an IAS 12 income tax is unresolved, so it stays in operating.
+[^3]: Worked back from SDL's 70: WWF = 2% of profit before tax (30.2); WPPF = 39.8, the residual, because its base excludes non-operating gains and losses. WPPF is a profit-sharing cost and therefore an employee benefit (IAS 19.9(c)). Whether WWF is an IAS 12 income tax is unresolved, so it stays in operating.
 [^4]: IFRS 18.B65–B66, applied by analogy to the receivable example.
-[^5]: Any non-IAS 12 levies within the 450 would be reclassified (IFRS 18.67).
-[^6]: Amounts unchanged [SDL-FI Notes 1–2]: 130 = 100 + 30; 95 = 50 + 20 + 25.
+[^5]: ICAP's guidance (Circular 7, 15 May 2024) treats minimum tax as a hybrid: tax on taxable profit at the normal rate is IAS 12 current tax, and any excess is a levy under IFRIC 21/IAS 37 ([ICAP guidance](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf)). IFRS 18.67 keeps the levy out of the income taxes category. Until the split is known, the 450 is shown as one line.
+[^6]: Amounts unchanged [SDL-FI Notes 1–2]: 130 = 100 + 30; 95 = 39.8 + 30.2 + 25.
 [^7]: Included in cost of sales [SDL-FI §2].
 [^8]: Starts from profit before taxation, as SDL does now [SDL-FI §1]. The rest of the current layout is assumed.
 [^9]: The inventory write-down and WPPF/WWF and exchange accruals fall within working capital movements, so they are not adjusted separately.
 [^10]: IAS 7.8 permits bank overdrafts repayable on demand within cash and cash equivalents. The negative balance is shown as running finance because the funding inflows were not supplied (A7).
-[^11]: Each delivery vehicle cost Rs 7.5 million and was bought on day 1 of the year, so the Rs 7.5 million cap in ITO 2001 s.22(13)(a) equals cost and does not restrict the deduction ([pkrevenue, 2026](https://pkrevenue.com/fbr-depreciation-rules-tax-year-2027/)). Per SDL instruction, the gain is taxed after allowing depreciation, so the taxable gain equals the accounting gain of 30. Two caveats: s.22(8) disallows depreciation in the year of disposal, and a Rs 30 million gain implies several vehicles. Disposal proceeds are not modelled (A7).
+[^11]: Cost Rs 7.5 million equals the cap in ITO 2001 s.22(13)(a), so the deduction is not restricted ([pkrevenue, 2026](https://pkrevenue.com/fbr-depreciation-rules-tax-year-2027/)). Per SDL instruction, the gain is taxed after allowing depreciation at 20%: taxable gain = 36.0 − 6.0 = 30, the same as the accounting gain. If s.22(8) applies (no depreciation in the year of disposal), the tax WDV stays at 7.5, giving a taxable gain of 28.5 and a tax effect of 8.5 instead of 8.9; flagged for tax review. Proceeds of 36.0 on a 7.5 vehicle are unusually high and should be confirmed.
 
 ---
 
@@ -419,6 +422,7 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 | S2C | IASB, IFRS 18 standard page; BDO *IFR Bulletin 2024/04*, section 2 | IASB / accounting firm | IAS 1 requirements moved to IAS 8 and IFRS 7 | [ifrs.org](https://www.ifrs.org/content/ifrs/home/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html); [BDO](https://www.bdo.global/getmedia/3a3d934d-280d-4477-a281-4a7c9af65dcb/IFRB-2024_04_IFRS-18-Presentation-and-Disclosure-in-Financial-Statements.pdf) |
 | S2D | Income Tax Ordinance, 2001, s.22(8), (10), (13)(a), as summarised by pkrevenue (2026) | Pakistani legislation (secondary) | Vehicle gain tax | [pkrevenue](https://pkrevenue.com/fbr-depreciation-rules-tax-year-2027/) |
 | S2E | IAS 19 *Employee Benefits* para 9(c) | IASB standard | WPPF as employee benefit | [ifrs.org](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html) |
+| S2F | ICAP, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, Circular 7, 15 May 2024 | ICAP guidance | Minimum tax / levy split | [icap.net.pk](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf) |
 | S3 | Commission Regulation (EU) 2026/338, Annex (IFRS 18, IAS 7, IAS 34 amendments) | Official adopted text | Cross-check; IAS 34.16A(m), 61; IAS 7.64 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/338/oj) |
 | S4 | IASB, IFRS 18 supporting materials page | IASB | Issue date | [ifrs.org](https://www.ifrs.org/content/ifrs/home/supporting-implementation/supporting-materials-by-ifrs-standards/ifrs-18.html) |
 | S5 | IASB, Primary Financial Statements project page | IASB | Replacement of IAS 1 | [ifrs.org](https://www.ifrs.org/content/ifrs/home/projects/work-plan/primary-financial-statements.html) |
@@ -437,4 +441,4 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 
 ## Appendix B — Arithmetic checks
 
-All figures recalculated from [SDL-FI] by script: gross profit 3,600; IFRS 18 operating profit 1,665; profit before financing and income taxes 1,920; profit before taxation 1,510 (= original); profit for the year 1,060 (= original); cash reclassification net nil; net cash movement (705.6) identical on both bases and tied to the balance sheet; balance sheet balances at 3,851.6; standard EBITDA 1,965; adjusted PAT 1,038.9; coverage 5.23× and 4.79×.
+All figures recalculated from [SDL-FI] by script: gross profit 3,600; IFRS 18 operating profit 1,665; profit before financing and income taxes 1,920; profit before taxation 1,510 (= original); profit for the year 1,060 (= original); cash reclassification net nil; net cash movement (677.1) identical on both bases and tied to the balance sheet; balance sheet balances at 3,851.6 (equity 983.5); WWF 30.2 + WPPF 39.8 = 70; standard EBITDA 1,965; adjusted PAT 1,038.9; coverage 5.23× and 4.79×.
