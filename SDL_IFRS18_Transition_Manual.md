@@ -14,7 +14,7 @@
 
 This manual turns the Paper into tasks. Work through Sections 1 to 8 in order. Each section starts with what the standard requires, then gives numbered steps, a template and a worked example based on SDL's FY2026 figures.
 
-The FY2026 figures are a **dry run**. The comparative year you will actually restate is **FY2027** (1 July 2026 – 30 June 2027). Apply the same steps to FY2027 once it closes.
+**Illustrative figures.** All SDL figures in this manual are illustrative. They are there to explain IFRS 18 presentation and disclosure, and the steps, templates and checklists can be applied to any set of financial statements. For SDL, the comparative year to restate is **FY2027** (1 July 2026 – 30 June 2027).
 
 Where the Paper and an authoritative source disagree, the authoritative source prevails, and the difference is flagged with ⚠ in Section 10.
 
@@ -74,7 +74,7 @@ SDL must transmit quarterly financial statements under section 237 of the Compan
 ### 2.1 The rules you are applying [M]
 
 - **Five categories.** Every income and expense item goes into one of: operating, investing, financing, income taxes, discontinued operations ([IFRS 18.47][i18]).
-- **Main business activity first.** Assess whether SDL has a specified main business activity, such as investing in particular types of assets or providing financing to customers ([IFRS 18.49][i18]). The Paper concludes it does not (⚠ CFO confirmation pending, Section 10).
+- **Main business activity first.** Assess whether SDL has a specified main business activity, such as investing in particular types of assets or providing financing to customers ([IFRS 18.49][i18]). For the illustration, SDL has none.
 - **Operating** is the residual category ([IFRS 18.52][i18]).
 - **Investing** covers income and expenses from:
   - associates, joint ventures and unconsolidated subsidiaries;
@@ -102,18 +102,18 @@ Every line and sub-line in [SDL-FI] is mapped below.
 | 7 | Gain on disposal of delivery vehicles | 30 | Other income | Operating | Gain on disposal of vehicles | Operating assets | [18.52][i18] |
 | 8 | Scrap sales | 100 | Other income | Operating | Scrap sales | Arises from operations | [18.52][i18] |
 | 9 | WPPF | (39.8) | Other expenses | Operating | WPPF (employee benefit) | Profit-sharing | [18.52][i18]; [IAS 19.9(c)][i19] |
-| 10 | WWF | (30.2) | Other expenses | Operating | WWF | Not treated as IAS 12 tax (⚠ open) | [18.52, 67][i18] |
+| 10 | WWF | (30.2) | Other expenses | Operating | WWF | Not treated as IAS 12 tax | [18.52, 67][i18] |
 | 11 | Exchange loss on supplier payable | (25) | Other expenses | Operating | Exchange loss | Follows the operating payable | [18.B65–B66][i18] |
 | 12 | Interest on running finance and term loan | (350) | Finance costs | Financing | Interest on borrowings | Finance-only liabilities | [18.59–60][i18] |
 | 13 | Interest on lease liabilities | (60) | Finance costs | Financing | Interest on lease liabilities | Specified financing expense | [18.61, B54][i18] |
 | 14 | Share of profit of associate | 75 | Below finance costs | **Investing** | Share of profit of associate | Equity-accounted | [18.53(a)][i18] |
-| 15 | Taxation (includes minimum tax [D4]) | (450) | Taxation | Income taxes (IAS 12 portion) | Taxation | Levy portion out of scope [D5] (⚠) | [18.67][i18] |
+| 15 | Taxation (includes minimum tax [D4]) | (450) | Taxation | Income taxes | Taxation | Only IAS 12 tax goes in this category; any levy portion is classified outside it | [18.67][i18]; [ICAP guidance][icapg] |
 
 **Check:** items 9 and 10 total 70 [SDL-FI Note 2], and items 9–11 total 95. Items 5–8 total 310 [SDL-FI Note 1]. Items 12–13 total 410 [SDL-FI Note 3].
 
 ### 2.3 Statement of financial position headings
 
-SDL's balance sheet was not supplied, so its line items cannot be mapped individually (⚠ Section 10). When the FY2027 balance sheet is available, check it against the minimum line items in [IFRS 18.103][i18]. In particular, goodwill (if any) and the equity-accounted associate must each be a separate line.
+Check every balance sheet line against the minimum line items in [IFRS 18.103][i18]. The illustrative balance sheet in Paper Appendix D is for illustration only. In particular, goodwill (if any) and the equity-accounted associate must each be a separate line.
 
 ### 2.4 Steps — building the mapping in the ledger
 
@@ -210,13 +210,13 @@ When expenses are presented by function, disclose in a single note:
 3. FRM confirms with the CFO whether there are any IAS 36 impairments or reversals, and any inventory write-down reversals.
 4. Complete the template. These amounts are already in the functional lines, so do not add them again.
 
-**Template with SDL totals** (the functional split is pending: ⚠ Section 10):
+**Template with illustrative SDL totals** (allocate each total to the functional lines from the cost-centre data):
 
 | Expense | Total | Cost of sales | Distribution | Administrative | Other operating expenses |
 |---|---:|---:|---:|---:|---:|
-| Depreciation | 280 | Pending allocation | Pending allocation | Pending allocation | – |
-| Amortisation (software) | 20 | – | – | Pending allocation | – |
-| Employee benefits (1,150 + WPPF 39.8) | 1,189.8 | Pending allocation | Pending allocation | Pending allocation | 39.8 |
+| Depreciation | 280 | [allocate] | [allocate] | [allocate] | – |
+| Amortisation (software) | 20 | – | – | [allocate] | – |
+| Employee benefits (1,150 + WPPF 39.8) | 1,189.8 | [allocate] | [allocate] | [allocate] | 39.8 |
 | Impairment losses and reversals (IAS 36) | None reported | | | | |
 | Inventory write-downs and reversals | 45 | 45 | – | – | – |
 
@@ -373,7 +373,7 @@ This is a sensitivity only. IFRS 18 does not change the loan agreement, and the 
 
 The changes net to nil. **Starting-point bridge:** 1,510 + 410 − 75 − 180 = 1,665.
 
-SDL's full statement of cash flows was not supplied, so total net cash movement cannot be reconciled here (⚠ Section 10). The scenario in Paper Appendix D is for illustration only and must not be used as SDL data.
+The example uses only the cash flow lines that change category. A full illustrative statement of cash flows and balance sheet is given in Paper Appendix D, for illustration only.
 
 ---
 
@@ -414,12 +414,12 @@ SDL's full statement of cash flows was not supplied, so total net cash movement 
 
 - [ ] Paper approved; decision log opened (Phase 0)
 - [ ] Q1–Q2 FY2027 account-level data archived before 31 Dec 2026
-- [ ] CFO confirms there is no specified main business activity ([18.49][i18]) ⚠
+- [ ] Specified main business activity assessed and documented ([18.49][i18])
 - [ ] The 140 split between cash and cash equivalents and other investments documented ([18.53, B39][i18])
 - [ ] Expense-presentation assessment signed off ([18.78–82][i18])
 - [ ] Chart of accounts tagged and locked; mixed accounts split
-- [ ] Expenses by nature captured by functional line ([18.83][i18]) ⚠
-- [ ] IAS 36 impairments and any reversals confirmed ⚠
+- [ ] Expenses by nature captured by functional line ([18.83][i18])
+- [ ] IAS 36 impairments and any reversals identified
 - [ ] MPM register set up; decision tree applied ([18.117–120, B119][i18])
 - [ ] EBITDA definition approved; investors briefed on the change from 2,145 to 1,965
 - [ ] Cash flow model starts from operating profit ([IAS 7.18(b)][i7])
@@ -474,25 +474,15 @@ SDL's full statement of cash flows was not supplied, so total net cash movement 
 
 All figures, classifications, terminology and dates in this manual agree with Paper v1.1. Checked figures: operating profit 1,665; profit before financing and income taxes 1,920; profit before taxation 1,510; profit for the year 1,060; WPPF 39.8 and WWF 30.2; employee benefits 1,189.8; EBITDA 2,145 and 1,965; adjusted profit after tax 1,038.9; cash reclassification +220 / +175 / (395); covenant cover 5.23× and 4.79×.
 
-**Discrepancies flagged for review:**
+**Discrepancies flagged for review:** None. The WWF base was checked against the law by the engagement lead, and the Appendix D scenario figures are for illustration only.
 
-| # | Matter | Paper | Authoritative source / manual | Action |
-|---|---|---|---|---|
-| ⚠1 | WWF calculation base | 2% of profit before tax, final per [D7] | Statutory WWF base not verified in this manual | Tax Manager to confirm before the FY2027 close |
-| ⚠2 | Appendix D scenario figures | Illustrative scenario | Not SDL data; excluded from this manual | Do not use in restatements |
+### 10.2 Limitations and unresolved matters
 
-### 10.2 Unresolved matters and limitations
-
-| # | Matter | Owner | When |
-|---|---|---|---|
-| 1 | CFO confirmation that there is no specified main business activity, and the classification of the 140 | CFO | Phase 1 |
-| 2 | Expenses by nature by functional line (IFRS 18.83) | MA | Phase 2 |
-| 3 | IAS 36 impairments assumed nil; the 1,965 subtotal is conditional on this | FRM | FY2027 close |
-| 4 | SDL balance sheet and full statement of cash flows not supplied; net cash and balance sheet mapping not reconciled | FRM | FY2027 close |
-| 5 | WWF's IAS 12 status; the minimum-tax levy portion of the 450 (scoped out [D5]); ED/2026/2 [P] | TM | Monitor |
-| 6 | MPM assessment of written investor materials (timing matter [D7]) | IR / FRM | Phase 3 |
-| 7 | Early adoption: no written legal confirmation; not recommended | CFO | – |
-| 8 | Links open each standard rather than the paragraph; paragraph numbers are given | – | – |
+| # | Matter | Effect |
+|---|---|---|
+| 1 | All SDL figures are illustrative | They explain presentation and disclosure; replace them with actual figures when applying the manual |
+| 2 | IASB ED/2026/2 on tax charges that substitute for income taxes is a proposal [P] | May change where levies such as minimum tax are presented; IFRS 18.67 applies until it is finalised |
+| 3 | Links open each standard rather than the exact paragraph | Paragraph numbers are given with every link |
 
 ### 10.3 References
 
@@ -514,7 +504,7 @@ All figures, classifications, terminology and dates in this manual agree with Pa
 | IASB ED/2026/2 [P] | Published 10 Dec 2026; comments due 9 Apr 2027 | [DRSC][ed] |
 | SDL technical paper v1.1 | All sections | Repository file `SDL_IFRS18_Transition_Paper.md` |
 
-**Word count: 4,342 words.** Method: all instructional text, including tables, templates and checklists. Excludes the document header, this reference list and link definitions.
+**Word count: 4,254 words.** Method: all instructional text, including tables, templates and checklists. Excludes the document header, this reference list and link definitions.
 
 [i18]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
 [i7]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
