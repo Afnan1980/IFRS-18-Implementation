@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Prepared for** | Chief Financial Officer and Financial Reporting Team, SDL |
-| **Status** | DRAFT v0.5 for internal review. Not approved. |
+| **Status** | DRAFT v0.5.1 for internal review. Not approved. |
 | **Date** | 13 December 2026 |
 | **Company data** | SDL financial information and reporting profile for the year ended 30 June 2026 (supplied by SDL, file `SDL_financials_summary.doc`), referred to as **[SDL-FI]** |
 | **Convention** | **[M]** = mandatory requirement of a standard or law. **[R]** = recommendation of this paper. All amounts are in Rs million. |
@@ -24,7 +24,7 @@ IFRS 18 *Presentation and Disclosure in Financial Statements* replaces IAS 1 ([I
 - **EBITDA:** On the standard definition (IFRS 18 operating profit plus depreciation and amortisation), EBITDA is **1,965**. That is an IFRS 18.118(b) subtotal, not a management-defined performance measure (MPM). Adjusted profit after tax remains an MPM (draft note in 5.5).
 - **Covenant:** Coverage is **4.79×** against the 4.00× minimum, down from 5.23× on the old definition.
 
-**Decisions needed now:** (i) Confirm the proposed classifications (Section 5). (ii) Supply the missing data listed in Section 9. (iii) Confirm that the lender accepts the standard EBITDA definition. (iv) Split the 450 tax charge between IAS 12 tax and minimum-tax levy.
+**Decisions needed now:** (i) Confirm the proposed classifications (Section 5). (ii) Supply the missing data listed in Section 9. (iii) Build the expenses-by-nature analysis by functional line (Phase 2).
 
 ---
 
@@ -350,12 +350,12 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 - [ ] CFO confirms that SDL has no specified main business activity of investing or customer financing
 - [ ] Classification of the 140 (cash and cash equivalents vs other investments) documented
 - [x] WPPF/WWF rates obtained (5% / 2%); confirm calculation base; WWF IAS 12 status open
-- [ ] Composition of the 450 taxation charge confirmed (IAS 12 tax vs levies)
+- [x] Taxation includes minimum tax; tax/levy split out of scope for this paper
 - [ ] Expenses by nature split by functional line (IFRS 18.83). Totals only for this paper; build in Phase 2
 - [x] IAS 36 impairments: nil reported
 - [ ] Inventory of public performance measures completed
 - [x] EBITDA definition decided (standard, 1,965); tax-effect method B141(b) chosen
-- [ ] Loan agreement EBITDA definition obtained
+- [x] Lender EBITDA confirmation out of scope for this paper
 - [ ] FY2027 IFRS 18 tagging operational for all quarters
 - [x] SECP/ICAP/lender view on early adoption: no stated preference
 - [ ] External auditor consulted on classifications and the MPM note
@@ -381,11 +381,11 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 | 2 | Balance sheet built on SDL's instructed assumptions A1–A7 (working-capital days, first year of operations, balancing figure to equity) | Statements in 5.3B–5.3C are illustrative; the negative cash (705.6) reflects unsupplied funding inflows | Assumptions **confirmed by engagement lead, 14 Dec 2026**; replace with actual balances when available |
 | 3 | Expenses by nature not split by functional line (SDL supplied totals only; accepted for this paper) | IFRS 18.83 analysis to be built in Phase 2 | Implementation action |
 | 4 | WPPF/WWF worked back from 70: WWF 2% × 1,510 = 30.2; WPPF = residual 39.8 (base 796, after excluding non-operating items) | Allocation indicative; presentation unaffected | Confirmed by engagement lead, 14 Dec 2026 |
-| 5 | The 450 includes minimum tax (confirmed). The split between IAS 12 tax and levy is not supplied | Income taxes category and MPM tax rate (B141(b)) may change | SDL tax team to compute under ICAP guidance [^5] |
+| 5 | The 450 includes minimum tax (confirmed). The split between IAS 12 tax and levy is not supplied | Income taxes category and MPM tax rate (B141(b)) may change | **Out of scope** per engagement lead, 14 Dec 2026 (less significant than presentation and disclosure changes) |
 | 6 | The IASB had not finalised its approach to non-income taxes as at its June 2026 meeting; later developments not verified | WWF and levy presentation uncertain | Monitor ([IASB AP12, June 2026, paras 1–2](https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf)) |
 | 7 | Vehicle gain tax effect (8.9): each vehicle cost Rs 7.5m, bought on day 1, so the cap equals cost and does not bind [^11] | Taxable gain 30 per SDL instruction; s.22(8) point remains | Confirmed by engagement lead, 14 Dec 2026 |
 | 7A | Inventory days applied to cost of sales and creditor days to sales (as instructed); tax assumed unpaid | Working-capital figures would change on other bases | **Confirmed by engagement lead, 14 Dec 2026** |
-| 8 | Loan agreement EBITDA definition not supplied; standard definition applied per SDL instruction | Covenant result (4.79×) is indicative | Treasury to confirm with the lender |
+| 8 | Loan agreement EBITDA definition not supplied; standard definition applied per SDL instruction | Covenant result (4.79×) is indicative | **Out of scope** per engagement lead, 14 Dec 2026 |
 | 9 | S.R.O. 2444(I)/2025 silent on early adoption; SECP, ICAP and lenders have no stated preference (per engagement lead) | Early adoption not prohibited | Resolved, 14 Dec 2026 |
 | 10 | Main-business-activity assessment and T-bill classification assumed (see 5.1) | Classification would change if the assumption is wrong | CFO confirmation |
 | 11 | ICAP adoption-status web page outdated | Conflicts with SECP S.R.O. | S.R.O. treated as authoritative |
