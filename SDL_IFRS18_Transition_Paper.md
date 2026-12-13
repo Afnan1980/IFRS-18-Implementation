@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Prepared for** | Chief Financial Officer and Financial Reporting Team, SDL |
-| **Status** | DRAFT v0.3 for internal review. Not approved. |
+| **Status** | DRAFT v0.3.1 for internal review. Not approved. |
 | **Date** | 13 December 2026 |
 | **Company data** | SDL financial information and reporting profile for the year ended 30 June 2026 (supplied by SDL, file `SDL_financials_summary.doc`), referred to as **[SDL-FI]** |
 | **Convention** | **[M]** = mandatory requirement of a standard or law. **[R]** = recommendation of this paper. All amounts are in Rs million. |
@@ -202,7 +202,7 @@ This table is a **dry run** on FY2026. The comparative period that must be resta
 | Less: investment income (investing) | (180) |
 | **Operating profit (IFRS 18 starting point, IAS 7.18(b))** | **1,665** |
 
-### 5.3A Illustrative balance-sheet assumptions (per SDL instruction)
+### 5.3A Illustrative balance-sheet assumptions (per SDL instruction; confirmed 14 Dec 2026)
 
 | # | Assumption | Basis | Result |
 |---|---|---|---|
@@ -374,13 +374,13 @@ The comparative year is already running. Phases 1 and 2 should therefore finish 
 | # | Matter | Effect | Action |
 |---|---|---|---|
 | 1 | SDL's statement of profit or loss data covers FY2026 only; FY2027 comparatives are not yet available | Section 5 is a dry run, not the C3 reconciliation | Repeat at FY2027 close |
-| 2 | Balance sheet built on SDL's instructed assumptions A1–A7 (working-capital days, first year of operations, balancing figure to equity) | Statements in 5.3B–5.3C are illustrative; the negative cash (705.6) reflects unsupplied funding inflows | Replace with actual balances when available |
+| 2 | Balance sheet built on SDL's instructed assumptions A1–A7 (working-capital days, first year of operations, balancing figure to equity) | Statements in 5.3B–5.3C are illustrative; the negative cash (705.6) reflects unsupplied funding inflows | Assumptions **confirmed by engagement lead, 14 Dec 2026**; replace with actual balances when available |
 | 3 | Expenses by nature are not split by functional line; IAS 36 impairments not stated | The IFRS 18.83 note is incomplete | SDL to provide |
 | 4 | WPPF and WWF supplied as one amount (70) | Cannot assess separately | SDL to split [^3] |
 | 5 | Composition of the 450 taxation charge (e.g. minimum or final taxes) unknown | Possible effect on the income tax category | SDL tax team to confirm [^5] |
 | 6 | The IASB had not finalised its approach to non-income taxes as at its June 2026 meeting; later developments not verified | WWF and levy presentation uncertain | Monitor ([IASB AP12, June 2026, paras 1–2](https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf)) |
-| 7 | Vehicle gain tax effect (8.9) rests on assumptions in [^11]; ITO 2001 s.22 references taken from secondary sources | MPM tax effect indicative | SDL tax team to confirm with vehicle-level data |
-| 7A | Inventory days applied to cost of sales and creditor days to sales (as instructed); tax assumed unpaid | Working-capital figures would change on other bases | CFO confirmation |
+| 7 | Vehicle gain tax effect (8.9) rests on assumptions in [^11]; ITO 2001 s.22 references taken from secondary sources | MPM tax effect indicative | Assumptions **confirmed by engagement lead, 14 Dec 2026**; update if vehicle-level data differ |
+| 7A | Inventory days applied to cost of sales and creditor days to sales (as instructed); tax assumed unpaid | Working-capital figures would change on other bases | **Confirmed by engagement lead, 14 Dec 2026** |
 | 8 | Loan agreement EBITDA definition not supplied; standard definition applied per SDL instruction | Covenant result (4.79×) is indicative | Treasury to confirm with the lender |
 | 9 | S.R.O. 2444(I)/2025 is silent on early adoption | Early-adoption permissibility in Pakistan unconfirmed | Seek SECP/ICAP clarification |
 | 10 | Main-business-activity assessment and T-bill classification assumed (see 5.1) | Classification would change if the assumption is wrong | CFO confirmation |
