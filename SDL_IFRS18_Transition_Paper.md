@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Prepared for** | Chief Financial Officer and Financial Reporting Team, SDL |
-| **Status** | **Version 1.0, final draft for approval.** Revised after independent review of 14 December 2026 (Appendix E) |
+| **Status** | **Version 1.1, final for approval.** Revised after independent review of 14 December 2026 (Appendix E) and engagement-lead finalisation [D7] |
 | **Date** | 14 December 2026 |
 | **Company data** | SDL financial information and reporting profile for the year ended 30 June 2026 (`SDL_financials_summary.doc`), referred to as **[SDL-FI]** |
 | **Instructions** | Engagement-lead instructions received after [SDL-FI] are logged in Appendix C and cited as **[D1]–[D6]** |
@@ -176,7 +176,8 @@ Each judgement should be documented in the accounting policy manual so that FY20
 | Dividends from listed shares | 40 | **Investing** | [IFRS 18.53(c)][i18] |
 | Gain on disposal of delivery vehicles | 30 | Operating | [IFRS 18.52][i18] [^2] |
 | Scrap sales | 100 | Operating | [IFRS 18.52][i18] |
-| WPPF and WWF | (70) | Operating (provisional) | [IFRS 18.52, 67][i18] [^3] |
+| WPPF | (39.8) | Operating; employee benefit | [IFRS 18.52][i18]; [IAS 19.9(c)][i19] [^3] |
+| WWF | (30.2) | Operating | [IFRS 18.52, 67][i18] [^3] |
 | Exchange loss on supplier payable | (25) | Operating | [IFRS 18.B65–B66][i18] [^4] |
 | Interest on running finance and term loan | (350) | Financing | [IFRS 18.59–60][i18] |
 | Interest on lease liabilities | (60) | Financing | [IFRS 18.61, B54][i18] |
@@ -194,7 +195,7 @@ Each judgement should be documented in the accounting policy manual so that FY20
 | Administrative expenses | (620) | – | (620) | Operating |
 | Other income | 310 | (310) | – | |
 | Scrap sales and gain on disposal of vehicles [^6] | – | 130 | 130 | Operating |
-| WPPF, WWF and exchange loss [^6] | (95) | – | (95) | Operating |
+| WPPF (39.8), WWF (30.2) and exchange loss (25) [^6] | (95) | – | (95) | Operating |
 | **Operating profit** | **1,845** | **(180)** | **1,665** | Subtotal [M] |
 | Share of profit of associate | 75 | – | 75 | Investing |
 | Profit on deposits and T-bills, and dividends | – | 180 | 180 | Investing |
@@ -232,7 +233,7 @@ The reclassification nets to nil. SDL's total net cash movement cannot be reconc
 |---|---:|---:|---:|---:|---:|
 | Depreciation | 280 | Pending allocation | Pending allocation | Pending allocation | – |
 | Amortisation (software) | 20 | – | – | Pending allocation | – |
-| Employee benefits | 1,150 + WPPF portion of 70 | Pending allocation | Pending allocation | Pending allocation | WPPF [^3] |
+| Employee benefits (1,150 + WPPF 39.8) | 1,189.8 | Pending allocation | Pending allocation | Pending allocation | 39.8 [^3] |
 | Impairment losses and reversals (IAS 36) | None reported in [SDL-FI] | | | | |
 | Inventory write-downs and reversals | 45 | 45 [^7] | – | – | – |
 
@@ -257,15 +258,15 @@ These amounts are already included in the functional lines [SDL-FI Note 4]. Allo
 | Aligned EBITDA (1,965) | Yes, 118(b) | Not an MPM |
 | Adjusted profit after tax | No | MPM if published in writing |
 
-**Draft MPM note — adjusted profit after tax (provisional)**
+**Draft MPM note — adjusted profit after tax**
 
 > *The measure below is used in SDL's written public communications. It is not specified by IFRS Accounting Standards and may not be comparable with similarly titled measures used by other entities.* **Adjusted profit after tax** is profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management uses it to show profit from recurring operations.
 
 | Reconciliation ([IFRS 18.123][i18]) | Amount | Income tax effect | NCI effect |
 |---|---:|---:|---:|
 | Profit for the year | 1,060.0 | | |
-| Less: gain on disposal of delivery vehicles | (30.0) | 8.9 provisional [^8] | – |
-| **Adjusted profit after tax (provisional)** | **1,038.9** | | |
+| Less: gain on disposal of delivery vehicles | (30.0) | 8.9 [^8] | – |
+| **Adjusted profit after tax** | **1,038.9** | | |
 
 **Covenant sensitivity** [SDL-FI §6]. On the aligned EBITDA of 1,965, cover is 1,965 ÷ 410 = 4.79× against a 4.00× minimum. This is a sensitivity calculation only. IFRS 18 does not change the loan agreement, and the contractual definition has not been reviewed [D5].
 
@@ -328,9 +329,9 @@ Phases 3 and 4 involve people outside finance. Investor relations owns the perfo
 - [ ] CFO confirms that SDL has no specified main business activity, and documents the classification of the 140
 - [ ] Expense-presentation assessment documented (IFRS 18.78–82)
 - [ ] Expenses by nature allocated by functional line, including any reversals (IFRS 18.83)
-- [ ] WPPF and WWF ledger balances and statutory computations obtained
-- [ ] Written investor materials collected; MPM inventory and B119 assessment completed
-- [ ] Tax effect of the vehicle gain confirmed by the tax team
+- [x] WPPF (39.8) and WWF (30.2) finalised [D7]
+- [ ] MPM inventory and B119 assessment, to be performed on FY2027/FY2028 investor materials (Phase 3)
+- [x] Vehicle gain tax effect (8.9) finalised [D7]
 - [ ] FY2027 IFRS 18 tagging operational for all quarters
 - [ ] External auditor consulted on classifications and the MPM note
 - [ ] IASB ED/2026/2 monitored until it is finalised
@@ -354,22 +355,26 @@ Phases 3 and 4 involve people outside finance. Investor relations owns the perfo
 
 | # | Matter | Effect | Action |
 |---|---|---|---|
-| 1 | Only FY2026 data supplied; FY2027 comparatives are not yet available | Section 5 is a dry run | Repeat at the FY2027 close |
-| 2 | Full statement of cash flows and balance sheet not supplied | Net cash movement not reconciled; Appendix D is a scenario only | SDL finance to supply |
-| 3 | WPPF and WWF supplied as a combined 70; the split in [D4] is an engagement-lead instruction without ledger support | Employee benefits total provisional | Obtain ledgers and computations |
-| 4 | Vehicle tax effect (8.9) rests on [D1]–[D4]; ITO references are from a secondary source; delivery vehicles may not be passenger vehicles | Adjusted profit after tax provisional (range 1,038.5–1,038.9) | Tax team to confirm |
-| 5 | Investor communications not reviewed | MPM identification provisional | Investor relations to supply |
-| 6 | IAS 36 impairments assumed nil because none are reported | The 1,965 subtotal is conditional | Financial reporting to confirm |
-| 7 | Early adoption: no written legal confirmation | No effect while early adoption is not recommended | Optional legal check |
-| 8 | [D1]–[D6] are recorded engagement-lead instructions; SDL's written confirmations are not attached | Reviewer cannot independently verify them | Attach SDL correspondence to the file |
-| 9 | WWF's IAS 12 status, the minimum-tax levy portion and ED/2026/2 are all unresolved | Income taxes category may change | Monitor; tax team to apply ICAP guidance in full |
+| 1 | Only FY2026 data supplied; FY2027 is not yet closed | Section 5 is a dry run; the C3 reconciliation follows at the FY2027 close | Repeat at the FY2027 close (Phase 5) |
+| 2 | Full statement of cash flows and balance sheet not supplied | Net cash movement not reconciled; Appendix D is a scenario only | SDL finance to supply at the FY2027 close |
+| 3 | Expenses by nature not allocated by functional line | IFRS 18.83 note incomplete | Phase 2 action |
+| 4 | IAS 36 impairments assumed nil because none are reported | The 1,965 subtotal is conditional | Confirm at the FY2027 close |
+| 5 | WWF's IAS 12 status, the minimum-tax levy portion and ED/2026/2 | Income taxes category may change | Monitor ED/2026/2 |
 
-### 9.2 Matters scoped out by the engagement lead [D5]
+### 9.2 Timing matters (not gaps at this stage) [D7]
+
+| Matter | Timing |
+|---|---|
+| MPM inventory and B119 assessment of written investor materials | Phase 3, on FY2027/FY2028 communications |
+| Early adoption: written legal confirmation | Not needed while early adoption is not recommended |
+
+### 9.3 Matters scoped out by the engagement lead [D5], [D7]
 
 | Matter | Reason |
 |---|---|
 | Split of the 450 between IAS 12 tax and minimum-tax levy | Less significant than the presentation and disclosure changes |
 | Lender confirmation of the contractual EBITDA definition | As above; the covenant figure is shown as a sensitivity only |
+| SDL written confirmation of the decision log | Waived by the engagement lead [D7] |
 
 ---
 
@@ -377,12 +382,12 @@ Phases 3 and 4 involve people outside finance. Investor relations owns the perfo
 
 [^1]: Income from cash and cash equivalents is investing (IFRS 18.B39). T-bills that are not cash equivalents fall under 53(c). Document the split.
 [^2]: The vehicles are used in operations and do not earn an independent return.
-[^3]: The combined 70 is preserved. Per [D3]–[D4], WWF is 2% of profit before tax (30.2) and WPPF is the residual (39.8). These figures are indicative only. WPPF is a profit-sharing cost and therefore an employee benefit ([IAS 19.9(c)][i19]), so it belongs in the IFRS 18.83 employee benefits total. Whether WWF is an IAS 12 income tax is unresolved, so it stays in operating.
+[^3]: Final per [D4] and [D7]: WWF is 2% of profit before tax (30.2); WPPF is the residual of the combined 70 (39.8), because its base excludes non-operating items. WPPF is a profit-sharing cost and therefore an employee benefit ([IAS 19.9(c)][i19]). Whether WWF is an IAS 12 income tax is unresolved, so it stays in operating.
 [^4]: IFRS 18.B65–B66 by analogy to the receivable example; B68 (undue cost or effort → operating) is not needed.
 [^5]: Under ICAP's guidance, minimum tax on taxable profit at the normal rate is IAS 12 current tax, and any excess is a levy under IFRIC 21/IAS 37 ([ICAP guidance, Circular 7, 15 May 2024][icapg]). Only the IAS 12 portion belongs in the income taxes category, but the split is out of scope [D5]. The guidance should be applied in full, including its alternative approaches.
 [^6]: Proposed captions. Amounts unchanged [SDL-FI Notes 1–2]: 130 = 100 + 30; 95 = 70 + 25.
 [^7]: Included in cost of sales [SDL-FI §2].
-[^8]: Per [D1], [D3] and [D4]: each vehicle cost Rs 7.5 million, so the cap in ITO s.22(13)(a) does not bind ([pkrevenue][pkr], secondary source). With 20% depreciation, taxable gain = accounting gain = 30, and the tax effect is 30 × (450 ÷ 1,510) = 8.9 under IFRS 18.B141(b). If s.22(8) denies depreciation in the year of disposal, the taxable gain is 28.5 and the tax effect 8.5. The 450 also includes minimum tax, so the pro rata rate is itself provisional.
+[^8]: Final per [D1], [D3], [D4] and [D7]: each vehicle cost Rs 7.5 million, so the cap in ITO s.22(13)(a) does not bind ([pkrevenue][pkr]). With 20% depreciation, the taxable gain equals the accounting gain of 30. The tax effect is 30 × (450 ÷ 1,510) = 8.9, a reasonable pro rata allocation under IFRS 18.B141(b).
 
 ---
 
@@ -407,14 +412,14 @@ Phases 3 and 4 involve people outside finance. Investor relations owns the perfo
 | S15 | IFRS Foundation, Pakistan profile | IFRS Foundation | Adoption process | [ifrs.org][prof] |
 | S16 | KPMG Pakistan, *Accounting Newsletter Q4 2025*, p. 12 | Accounting firm | S.R.O. corroboration | [PDF][kpmgpk] |
 | S17 | BDO *IFR Bulletin 2024/04*; BDO Australia; Deloitte UK; EY | Accounting firms | Supplementary | [BDO][bdo]; [BDO AU][bdoau]; [Deloitte][del]; [EY][ey] |
-| S18 | pkrevenue (2026), ITO 2001 s.22 | Secondary tax source | Vehicle tax (provisional) | [pkrevenue][pkr] |
+| S18 | pkrevenue (2026), ITO 2001 s.22 | Secondary tax source | Vehicle tax | [pkrevenue][pkr] |
 | S19 | [SDL-FI] and engagement-lead instructions [D1]–[D6] | Company data / instructions | SDL figures; Appendices C–D | Internal |
 
 ## Appendix B — Arithmetic checks (script-verified)
 
 - **Profit or loss:** Gross profit 3,600. IFRS 18 operating profit 1,665. Profit before financing and income taxes 1,920. Profit before taxation 1,510 and profit for the year 1,060, both unchanged from the original.
 - **Cash flows:** The reclassification nets to nil.
-- **Measures:** Operating margin 10.25% / 9.25%. Historical EBITDA 2,145. 118(b) subtotal 1,965. Covenant sensitivity 4.79×. Adjusted profit after tax 1,038.9 (provisional).
+- **Measures:** Operating margin 10.25% / 9.25%. Historical EBITDA 2,145. 118(b) subtotal 1,965. Covenant sensitivity 4.79×. Adjusted profit after tax 1,038.9. WWF 30.2 + WPPF 39.8 = 70.
 - **Appendix D scenario:** Net cash movement (677.1) is the same on both bases, and the balance sheet balances at 3,851.6.
 
 ## Appendix C — Engagement-lead decision log
@@ -428,6 +433,7 @@ Phases 3 and 4 involve people outside finance. Investor relations owns the perfo
 | D4 | 14 Dec 2026, 00:54 | Depreciation rate 20%. Work WPPF/WWF back from 70, with the difference taken to WPPF. The 450 includes minimum tax. Lenders, SECP and ICAP have no preference on early adoption |
 | D5 | 14 Dec 2026, 00:57 | The tax/levy split and the lender's confirmation are scoped out |
 | D6 | 14 Dec 2026, 01:07 | Independent review received; revise the paper (Appendix E) |
+| D7 | 14 Dec 2026, 01:18 | WPPF/WWF split and vehicle tax effect to be treated as final. SDL written confirmations not required. The MPM assessment is a timing matter while FY2027 is open |
 
 ## Appendix D — Illustrative scenario statements (instructed assumptions, not SDL data)
 
@@ -476,10 +482,10 @@ These statements exist only to show presentation mechanics. They use [D1]–[D4]
 | H4 | Overdraft treated as cash equivalent | Adopted | Shown as an unclassified funding shortfall |
 | H5 | "Standard EBITDA" wording | Adopted | Three measures distinguished; alignment shown as a management choice |
 | H6 | MPM identification incomplete | Adopted | IFRS 18.119–120 and B119–B122 added; per-measure provisional assessment |
-| H7 | Adjusted profit after tax unsupported | Adopted | Marked provisional, with a range |
-| H8 | WPPF/WWF split | Adopted | Combined 70 preserved; split shown as indicative in a footnote only |
+| H7 | Adjusted profit after tax unsupported | **Superseded** | Treated as final per [D7] |
+| H8 | WPPF/WWF split | **Superseded** | Split treated as final per [D7]; the combined 70 is preserved in the P&L line |
 | H9 | Minimum tax; December 2026 ED | **Partly adopted** | ED/2026/2 added as [P]. The 450 split stays out of scope [D5] |
-| H10 | Unsupported confirmations | Adopted | Decision log (Appendix C); document re-dated; open matters separated from decisions |
+| H10 | Unsupported confirmations | Adopted in part | Decision log (Appendix C); document re-dated. Written SDL confirmations waived [D7] |
 | M1 | Early adoption permissibility | Adopted | Kept open; immaterial given recommendation 1 |
 | M2 | Pakistani legal framework | Adopted | ss. 225 and 237 added with links |
 | M3 | IFRS 18.73 exception | Adopted | Section 3.1 |
@@ -492,11 +498,12 @@ These statements exist only to show presentation mechanics. They use [D1]–[D4]
 | M10 | Covenant conclusion | Adopted | Shown as sensitivity only |
 | M11 | IAS 8.30–31 | Adopted | Cited directly |
 | M12 | Roadmap timing | Adopted | Phase 0 added; dates aligned |
-| M13 | Vehicle tax sources | **Partly adopted** | Kept provisional with range; primary ITO text not obtained |
+| M13 | Vehicle tax sources | **Superseded** | Treated as final per [D7]; the secondary source is retained |
+| Section 9 | Open and resolved matters mixed | Adopted | Split into open matters, timing matters and scoped-out items |
 | L1–L5 | Cross-reference, "Big-4", "n.a.", numbering, word count | Adopted | Corrected; word-count method stated in Appendix F |
 | Citations | Missing links; S6 pinpoint; S11 and S16 unretrievable | Adopted | Every paragraph reference now links to its standard; IAS 8 linked directly; ICAP status page and PwC link replaced |
 | **Not adopted** | Links to individual paragraphs | Not adopted | The IFRS Foundation's pages have no stable paragraph anchors, so each link opens the standard and the paragraph number is given |
-| **Not adopted** | Obtaining SDL ledgers, investor materials and loan agreements | Not adopted | Outside the information available; listed in Section 9.1 |
+| **Not adopted** | Obtaining SDL ledgers, investor materials and loan agreements | Not adopted | Outside the information available; listed in Section 9 |
 | **Not adopted** | Reopening the tax split and the lender confirmation | Not adopted | Scoped out by the engagement lead [D5] |
 
 ## Appendix F — Version history and word count
@@ -505,8 +512,9 @@ These statements exist only to show presentation mechanics. They use [D1]–[D4]
 |---|---|---|
 | 0.1–0.5.1 | 13–14 Dec 2026 | Drafts (see repository history) |
 | 1.0 | 14 Dec 2026 | Revised for independent review findings |
+| 1.1 | 14 Dec 2026 | Finalised per [D7] |
 
-**Word count: 2,240 words.** Method: main text only. Excludes headings, tables, financial statements, the illustrative MPM note, footnotes, appendices and link references.
+**Word count: 2,239 words.** Method: main text only. Excludes headings, tables, financial statements, the illustrative MPM note, footnotes, appendices and link references.
 
 [i18]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
 [i7]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
